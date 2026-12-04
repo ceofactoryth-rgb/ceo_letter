@@ -150,19 +150,19 @@ STYLE. Image 1 is the character BAITOEY, Image 2 is the room, Image 3 is the art
 ```
 ป้ายชื่อ "ใบเตย" ตัวเรนเดอร์วางไว้ที่ (0.62, 0.20) ถ้าไม่ตรงหัว ให้ปรับ `overlays.at` ใน scene.json
 
-#### S04 · 9.4–12.9 · 🖼 (กล้องดันเข้าช้าๆ)
+#### S04 · 9.4–13.1 · 🖼 (กล้องดันเข้าช้าๆ)
 **Nano Banana** · Image 1 = `mom_sheet`, Image 2 = S01 (style anchor)
 ```
 STYLE. Image 1 is the character MOM, Image 2 is the art-style reference. A small Thai home kitchen at night in warm orange light (#E7A35A): a wooden table with a rice cooker and a thermos, rattan baskets on shelves, a red-and-cream checkered tablecloth (#8E2B2B, #F3E6C9), a wall clock. MOM stands beside the table in an eye-level medium shot, phone at her ear, her other hand resting on the table, worried but calm. Her head is centred horizontally at about 27% from the top. Warm and cosy, in contrast to the cold blue night scenes. KEEP FRAME NO-TEXT
 ```
 
-#### S05 · 12.9–15.9 · 🖼 (ช็อตเบาะแส ห้ามทำให้ปลั๊กเด่นเกินไป)
+#### S05 · 13.1–16.5 · 🖼 (ช็อตเบาะแส ห้ามทำให้ปลั๊กเด่นเกินไป)
 **Nano Banana** · Image 1 = `living_master`, Image 2 = `baitoey_sheet`
 ```
 STYLE. Same room as Image 1. A low floor-level close-up of the fridge base and the orange power strip lying on the floor, the fridge plug inserted and a tiny red power-switch light glowing. The edge of a thin sheet of water creeps toward the power strip, about a palm's width away. In the softly blurred background: BAITOEY's bare feet (from Image 2) resting on a dry stair step well above the floor. Calm, ordinary-looking, nothing dramatic. FRAME NO-TEXT
 ```
 
-#### S06 · 15.9–19.1 · 🖼
+#### S06 · 16.5–19.7 · 🖼
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = `alley_master`, Image 3 = S01
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the soi outside, Image 3 is the art-style reference. An over-the-shoulder shot from behind BAITOEY standing on the stairs, looking out through a window at the soi: every neighbouring house is pitch dark, only rooftop silhouettes and rain streaks. On the window glass floats a warm orange reflection of her own ceiling bulb. Warm rim light on her hair and shoulder. A false sense of comfort. KEEP FRAME NO-TEXT
@@ -170,7 +170,7 @@ STYLE. Image 1 is BAITOEY, Image 2 is the soi outside, Image 3 is the art-style 
 
 ### ช่วง 3 — ไต่ระดับ
 
-#### S07a · 19.1–21.3 · 🎬
+#### S07a · 19.7–21.9 · 🎬
 **Nano Banana** · Image 1 = `living_master`, Image 2 = `baitoey_sheet`
 ```
 STYLE. Same room as Image 1, now flooded. A high-angle shot from the top of the staircase looking down at the whole ground floor, covered with murky green-teal water. A flip-flop and a plastic basin float. The power strip is submerged, only a faint orange shape beside the fridge. BAITOEY (Image 2) stands on the third step from the bottom with dry feet, small in the lower-right of the frame. KEEP FRAME NO-TEXT
@@ -181,22 +181,22 @@ A long dark shape glides just under the water surface past the bottom of the sta
 ```
 Negative เพิ่ม: `snake head, monster, creature emerging, big splash`
 
-#### S07b · 21.3–24.5 · 🖼 (กล้องดันเข้า)
+#### S07b · 21.9–25.1 · 🖼 (กล้องดันเข้า)
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = S07a
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the same scene a moment earlier. A medium half-body shot of BAITOEY on the stairs, her head snapping toward a dark back door off-frame left, flickering bulb light across her face, tense. Dark water fills the bottom of the frame. Her face is in the upper half of the frame. KEEP FRAME NO-TEXT
 ```
 
-#### S08 · 24.5–28.1 · 🃏 การ์ด 1 (15 ซม.)
+#### S08 · 25.1–28.7 · 🃏 การ์ด 1 (15 ซม.)
 ตัวเรนเดอร์ใช้ภาพ S07a เบลอเป็นพื้นหลังให้เอง
 
-#### S09 · 28.1–31.7 · 🖼 (กล้องดันเข้าช้าๆ)
+#### S09 · 28.7–32.6 · 🖼 (กล้องดันเข้าช้าๆ)
 **Nano Banana** · Image 1 = `alley_master`, Image 2 = `uncle_som_sheet`, Image 3 = S01
 ```
 STYLE. Image 1 is the soi, Image 2 is UNCLE SOM, Image 3 is the art-style reference. A POV from inside the house through the open front door; the dark door frame is a foreground silhouette. Outside, the soi water is perfectly still like a mirror, a plastic bag floating motionless. Across the soi, UNCLE SOM's house is dark except for a warm torch beam moving in an upstairs window, his silhouette faintly visible. That window is centred horizontally at about 36% from the top. FRAME NO-TEXT
 ```
 
-#### S10 · 31.7–34.3 · 🎬
+#### S10 · 32.6–35.2 · 🎬
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = `living_master`
 ```
 STYLE. A side, low close-up of the last dry wooden stair step and the dark water surface just below it, in the room from Image 2. BAITOEY's bare foot and lower leg (skin tone and grey shorts as in Image 1) are just lifting off the step. The ceiling-bulb reflection shimmers on the water. The foot does NOT touch the water. FRAME NO-TEXT
@@ -209,7 +209,7 @@ Negative เพิ่ม: `foot touching water, splash, wading, stepping into wa
 
 ### ช่วง 4 — หันเห
 
-#### S11 · 34.3–37.5 · 🎬
+#### S11 · 35.2–38.4 · 🎬
 **Nano Banana** · Image 1 = `uncle_som_sheet`, Image 2 = `alley_master`
 ```
 STYLE. Image 1 is UNCLE SOM, Image 2 is the soi. A medium shot of UNCLE SOM leaning out of his upstairs window across the soi, one hand raised in a stop gesture, the other pointing his torch straight at the camera; the warm beam cuts through the rain and flares softly. His house has no electric light at all, only the torch. KEEP FRAME NO-TEXT
@@ -220,7 +220,7 @@ The old man waves his raised hand urgently in a stop gesture while his torch bea
 ```
 Negative เพิ่ม: `mouth opening, lip sync`
 
-#### S12 · 37.5–41.3 · 🎬 (ภาพค้างที่ 40.5 ตัวเรนเดอร์ทำให้เอง)
+#### S12 · 38.4–42.4 · 🎬 (ภาพค้างที่ 41.6 ตัวเรนเดอร์ทำให้เอง)
 **Nano Banana** · Image 1 = `living_master`
 ```
 STYLE. An underwater close-up in the flooded room from Image 1: the orange power strip lies submerged beside the fridge base, its red switch light still on. One tiny blue-white spark at a single socket, a few small bubbles rising, the ceiling light shimmering through the water surface above. A dark maroon (#8E2B2B) vignette at the edges. No people. FRAME NO-TEXT
@@ -233,7 +233,7 @@ Negative เพิ่ม: `explosion, fire, big lightning bolt, person`
 
 ### ช่วง 5 — หักมุม
 
-#### S13 · 41.3–44.7 · 🎬 ใช้เฟรมเริ่มและเฟรมจบ (แฟลชขาวตอนต้นช็อต ตัวเรนเดอร์ทำให้เอง)
+#### S13 · 42.4–45.8 · 🎬 ใช้เฟรมเริ่มและเฟรมจบ (แฟลชขาวตอนต้นช็อต ตัวเรนเดอร์ทำให้เอง)
 **Nano Banana (เฟรมเริ่ม → `shots/S13.png`)** · Image 1 = `baitoey_sheet`, Image 2 = S10
 ```
 STYLE. Same place and art style as Image 2. An extreme close-up at water level, from the side: BAITOEY's toes (Image 1) hover about two inches above the dark water surface, not touching it. One drop of water is falling from the hem of her shorts. The bulb reflection trembles under her sole. FRAME NO-TEXT
@@ -248,14 +248,14 @@ The single drop falls and makes ripple rings; the foot slowly pulls back up and 
 ```
 Negative เพิ่ม: `foot touching water, splash`
 
-#### S14 · 44.7–48.1 · 🖼 (กล้องถอยออก)
+#### S14 · 45.8–49.2 · 🖼 (กล้องถอยออก)
 **Nano Banana** แก้จากภาพ S01 ในแชตเดิม
 ```
 Edit this image: in the upstairs windows of the other houses add tiny warm torch and candle glows (those families cut their power and moved upstairs). Shift the one lit ground-floor window and its reflection to a sickly orange-red so it feels threatening instead of cosy. Keep the composition and everything else exactly the same.
 ```
 ถ้าข้ามภาพนี้ ตัวเรนเดอร์จะใช้ภาพ S01 ย้อมสีส้มแดงให้เอง
 
-#### S15 · 48.1–50.7 · 🎬 กล้องเลื่อนลง ใช้เฟรมเริ่มและเฟรมจบ
+#### S15 · 49.2–51.8 · 🎬 กล้องเลื่อนลง ใช้เฟรมเริ่มและเฟรมจบ
 **Nano Banana (เฟรมเริ่ม → `shots/S15.png`)** · Image 1 = `living_master`
 ```
 STYLE. In the room from Image 1: a close view of the glowing ceiling bulb near the top of the frame, its electrical wire running down the cream wall toward a wall socket at the bottom of the frame. No people. FRAME NO-TEXT
@@ -272,15 +272,15 @@ One smooth, slow camera tilt down from the glowing ceiling bulb, following the e
 
 ### ช่วง 6 — บทเรียน
 
-#### S16 · 50.7–53.9 · 🖼 (กล้องถอยออก) ภาพนี้เป็นพื้นหลังของการ์ด 2 และ 3 ด้วย
+#### S16 · 51.8–55.0 · 🖼 (กล้องถอยออก) ภาพนี้เป็นพื้นหลังของการ์ด 2 และ 3 ด้วย
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = `living_master`, Image 3 = S01
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the room (now flooded), Image 3 is the art-style reference. A medium shot from a slightly low angle in mid-room: BAITOEY sits hugging her knees on a high stair step, feet dry, the yellow phone at her ear, looking up at the still-glowing ceiling bulb. Dark water fills the lower part of the frame. Relieved but still afraid. She is in the upper half of the frame. KEEP FRAME NO-TEXT
 ```
 
-#### S17 · 53.9–58.5 · 🃏 การ์ด 2 (94% และกราฟแท่ง)
+#### S17 · 55.0–59.6 · 🃏 การ์ด 2 (94% และกราฟแท่ง)
 
-#### S18a · 58.5–59.7 · 🎬 ฉาก "ควรทำตั้งแต่แรก" พื้นแห้ง โทนสว่างกว่าฉากอื่นเล็กน้อย
+#### S18a · 59.6–60.8 · 🎬 ฉาก "ควรทำตั้งแต่แรก" พื้นแห้ง โทนสว่างกว่าฉากอื่นเล็กน้อย
 **Nano Banana** · Image 1 = `living_master`, Image 2 = `baitoey_sheet`
 ```
 STYLE, with a slightly brighter palette. The room from Image 1 with a completely DRY floor, before the flood. A close-up of BAITOEY's dry hands (skin tone and mint sleeve from Image 2) holding the fridge plug where it enters the orange power strip on the floor. FRAME NO-TEXT
@@ -290,7 +290,7 @@ STYLE, with a slightly brighter palette. The room from Image 1 with a completely
 The dry hands pull the plug out of the orange power strip in one clean motion. Static camera. KLING-STYLE
 ```
 
-#### S18b · 59.7–60.9 · 🎬
+#### S18b · 60.8–62.0 · 🎬
 **Nano Banana** แก้จากภาพ S18a ในแชตเดิม
 ```
 Edit this image: now both hands hold the unplugged orange power strip, lifting it toward a high wooden shelf on the wall. Keep the style, lighting and everything else the same.
@@ -300,7 +300,7 @@ Edit this image: now both hands hold the unplugged orange power strip, lifting i
 Both hands lift the orange power strip and set it down on the high shelf. Static camera. KLING-STYLE
 ```
 
-#### S18c · 60.9–62.1 · 🎬 ใช้เฟรมเริ่มและเฟรมจบ
+#### S18c · 62.0–63.2 · 🎬 ใช้เฟรมเริ่มและเฟรมจบ
 **Nano Banana (เฟรมเริ่ม → `shots/S18c.png`)** · Image 1 = S18a
 ```
 STYLE, same brighter palette as Image 1. A close-up of a grey main breaker box on the wall, the main lever up, BAITOEY's dry hand resting on the lever. The room behind is lit by the warm ceiling bulb. FRAME NO-TEXT
@@ -314,18 +314,18 @@ Edit this image: the main lever is now pushed down and the room light is off; th
 The hand pushes the main breaker lever down and the room light switches off. Static camera. KLING-STYLE
 ```
 
-#### S19 · 62.1–65.4 · 🖼 (ตัวเรนเดอร์วาดเส้นประกากบาทจาก (0.33, 0.50) ไป (0.76, 0.27))
+#### S19 · 63.2–66.5 · 🖼 (ตัวเรนเดอร์วาดเส้นประกากบาทจาก (0.33, 0.50) ไป (0.76, 0.27))
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = `living_master`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the room, flooded again (present time). A high-angle wide shot from the top of the stairs: BAITOEY sits on a high step with her back to the camera, at about 30% from the left and 50% from the top of the frame. Across the room on the far wall is the grey breaker box, at about 75% from the left and 27% from the top, separated from her by dark water. She does not go down. KEEP FRAME NO-TEXT
 ```
 
-#### S20a · 65.4–68.9 · 🃏 การ์ด 3 (1130 / 1129 / 1669)
+#### S20a · 66.5–70.0 · 🃏 การ์ด 3 (1130 / 1129 / 1669)
 ตัวเรนเดอร์ใช้ภาพ S16 เบลอเป็นพื้นหลังให้เอง
 
 ### ช่วง 7 — ปิดท้าย
 
-#### S20b · 68.9–70.8 · 🎬 (ตัวเรนเดอร์จางดำท้ายช็อตให้เอง)
+#### S20b · 70.0–71.9 · 🎬 (ตัวเรนเดอร์จางดำท้ายช็อตให้เอง)
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = S16
 ```
 STYLE. Same room and art style as Image 2. A medium-wide shot: two warm rescue-team torch beams shine in through the open front door, crossing the wall and falling across BAITOEY (Image 1) sitting on the stairs. Rain easing outside. KEEP FRAME NO-TEXT
