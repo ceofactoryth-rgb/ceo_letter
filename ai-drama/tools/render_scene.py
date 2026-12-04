@@ -473,6 +473,12 @@ def write_srt(scene, path, key):
 
 
 # ---------------------------------------------------------------- main
+def ff_path(p):
+    """Quote a file path for an ffmpeg filter option, on Windows too (D:\\My Folder\\x.ass)."""
+    p = os.path.abspath(p).replace("\\", "/").replace(":", r"\:").replace("'", r"'\''")
+    return f"'{p}'"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("scene")
@@ -533,9 +539,8 @@ def main():
                 "[r][d]amix=inputs=2:normalize=0,afade=t=in:d=1.5,"
                 f"afade=t=out:st={max(0, total - 2)}:d=2,pan=stereo|c0=c0|c1=c0[aout]")
 
-    fontsdir = FONT_DIR.replace(":", r"\:")
     vf = (f"vignette=angle=PI/4.2,noise=alls=5:allf=t,eq=saturation=0.92,"
-          f"ass={ass_path.replace(':', chr(92) + ':')}:fontsdir={fontsdir},format=yuv420p")
+          f"ass={ff_path(ass_path)}:fontsdir={ff_path(FONT_DIR)},format=yuv420p")
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps),
            "-i", "-"] + audio_args
     if amix:
