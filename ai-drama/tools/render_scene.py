@@ -489,9 +489,11 @@ def main():
     fps = scene.get("fps", 30)
     W = int(scene.get("width", 1080) * args.preview_scale) // 2 * 2
     H = int(scene.get("height", 1920) * args.preview_scale) // 2 * 2
-    render_dir = os.path.join(base, "render")
+    out = os.path.abspath(args.out or os.path.join(base, "render", scene.get("output", "scene.mp4")))
+    # side outputs (.ass, .srt, storyboard) go next to the video, so a test render elsewhere
+    # never overwrites the scene's own render/ files
+    render_dir = os.path.dirname(out)
     os.makedirs(render_dir, exist_ok=True)
-    out = args.out or os.path.join(render_dir, scene.get("output", "scene.mp4"))
 
     shots = scene["shots"]
     total = shots[-1]["end"]
