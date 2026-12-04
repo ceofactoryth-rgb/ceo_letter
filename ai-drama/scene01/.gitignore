@@ -1,0 +1,2 @@
+# rendered videos are large; keep them out of git (re-render with tools/render_scene.py)
+render/*.mp4
