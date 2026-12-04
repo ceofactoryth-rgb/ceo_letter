@@ -359,11 +359,25 @@ def frame_at(src, W, H, move, t, rng):
     return src.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + bw, y0 + bh))
 
 
-def video_frames(path, W, H, n, fps):
-    """Decode an image-to-video clip as cover-cropped RGB frames, hold last frame if short."""
-    cmd = ["ffmpeg", "-v", "error", "-i", path, "-vf",
-           f"fps={fps},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1",
-           "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
+def clip_duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                         check=True, capture_output=True, text=True).stdout.strip()
+    return float(out)
+
+
+def video_frames(path, W, H, n, fps, start=0.0, speed=1.0, fit=False):
+    """Decode an image-to-video clip as cover-cropped RGB frames, hold last frame if short.
+
+    Kling and similar tools generate 3-15 s clips, usually longer than a shot:
+      start  -> skip this many seconds into the clip (pick the best part)
+      speed  -> playback speed (2.0 = twice as fast)
+      fit    -> compute the speed so the rest of the clip (after start) fills the shot exactly
+    """
+    if fit:
+        speed = max(0.25, (clip_duration(path) - start) / (n / fps))
+    cmd = ["ffmpeg", "-v", "error", "-ss", f"{start}", "-i", path, "-vf",
+           f"setpts=PTS/{speed},fps={fps},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1",
+           "-frames:v", str(n), "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     raw = subprocess.run(cmd, check=True, capture_output=True).stdout
     size = W * H * 3
     frames = [Image.frombytes("RGB", (W, H), raw[i:i + size]) for i in range(0, len(raw) - size + 1, size)]
@@ -543,7 +557,8 @@ def main():
             get = lambda i, bg=bg, card=shot["card"]: card_frame(bg, card, W, H, i / fps)
             kind = "card"
         elif clip:
-            frames = video_frames(clip, W, H, n, fps)
+            frames = video_frames(clip, W, H, n, fps, start=shot.get("clip_start", 0.0),
+                                  speed=shot.get("clip_speed", 1.0), fit=shot.get("clip_fit") == "fit")
             get = lambda i, frames=frames: frames[i]
             kind = "clip"
         else:
