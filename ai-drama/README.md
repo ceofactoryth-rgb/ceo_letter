@@ -45,4 +45,19 @@ python3 ai-drama/tools/render_scene.py ai-drama/scene01/scene.json --no-en      
 - `subtitles_th.srt` และ `subtitles_en.srt` สำหรับ CapCut หรือ TikTok
 - `storyboard.jpg`
 
+## สร้างภาพด้วย Nano Banana ผ่าน Gemini API
+
+ภาพอ้างอิงตัวละครและฉากที่อนุมัติแล้วอยู่ใน `sceneXX/refs/` ส่วนคีย์ Gemini ให้ใส่เป็น Network secret ของ environment (host `generativelanguage.googleapis.com`, header `x-goog-api-key`, ไม่มี prefix) หรือตั้งตัวแปร `GEMINI_API_KEY`
+
+บัญชีฟรีของ Gemini API มีโควตาสร้างภาพเป็น 0 ต้องเปิด billing ก่อนใช้งาน
+
+```bash
+python3 ai-drama/tools/gen_image.py --list    # ดูรุ่นภาพที่คีย์ใช้ได้
+cd ai-drama/scene01
+python3 ../tools/gen_image.py --prompt-file p.txt --ref refs/baitoey_sheet.png --ref refs/living_master.png \
+    --aspect 9:16 --size 2K --out shots/S03.png
+```
+
+ใส่ `--ref` ตามลำดับเดียวกับที่พรอมต์เรียก "Image 1, Image 2, …" ส่วนรุ่นตั้งต้นคือ Nano Banana Pro (`gemini-3-pro-image`) ถ้าต้องการรุ่นอื่นให้เปลี่ยนด้วย `--model`
+
 ฟอนต์ที่ใช้คือ Kanit (SIL Open Font License) อยู่ใน `tools/fonts/`
