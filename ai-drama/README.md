@@ -64,6 +64,12 @@
 - `"silence": [[39.6, 40.4]]` ปิดเสียงทุกแทร็กในช่วงนั้น ใช้กับจังหวะเงียบสนิทก่อนหักมุม
 - `"vo_trim": 0.15` ตัดไฟล์เสียงพากย์แต่ละแถวที่เวลาจบของซับบวก 0.15 วินาที กันเสียงยาวเกินล้นเข้าช่วงเงียบ (ไม่ใส่ = เล่นเต็มไฟล์)
 
+ถ้าเสียงพากย์จริงยาวกว่าช่องซับ ให้ยืดไทม์ไลน์ด้วย `tools/retime.py` แทนการเร่งเสียง ใส่ `เวลา:วินาทีที่เพิ่ม` ตามเวลาเดิม ทุกค่าเวลาที่อยู่ตั้งแต่จุดนั้นจะเลื่อนตาม (ช็อต ซับ `freeze_at` และ `silence`) รวมถึงหัวข้อช็อตใน `04_shotlist_prompts.md` ด้วย
+
+```bash
+python3 ai-drama/tools/retime.py ai-drama/scene04/scene.json 11.5:0.5 26.0:0.35
+```
+
 ```bash
 python3 ai-drama/tools/render_scene.py ai-drama/scene01/scene.json              # 1080x1920 เต็ม
 python3 ai-drama/tools/render_scene.py ai-drama/scene01/scene.json --temp-audio # ใส่เสียงฝนชั่วคราว

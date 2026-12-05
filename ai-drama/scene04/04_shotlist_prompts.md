@@ -80,7 +80,7 @@ STYLE. A prop reference sheet on a plain warm cream background (#F3E6C9), four o
 
 ### ช่วง 1 — ฮุก
 
-#### S01 · 0.0–2.2 · 🖼 (ดันกล้องเข้าช้าๆ หาจอ)
+#### S01 · 0–2.2 · 🖼 (ดันกล้องเข้าช้าๆ หาจอ)
 Image 1 = `refs/living_evening.png`, Image 2 = `refs/props_sheet.png`
 ```
 STYLE. Image 1 is the living room, Image 2 shows the props. A straight top-down view onto the low wooden coffee table from Image 1. BAITOEY's phone with the yellow case lies face-up in the upper half of the frame, its screen centred at about 50% from the left and 27% from the top, the phone about one third of the frame wide; the screen is lit. Beside it the dark grey phone with no case lies face-down, and the edge of the laptop enters from the bottom. A warm amber stripe of window light (#E7A35A) across one corner of the table. No people, no hands. SCREEN FRAME NO-TEXT
@@ -96,14 +96,14 @@ STYLE. Image 1 is MOM, Image 2 is her kitchen. A medium-wide shot at eye level, 
 
 ### ช่วง 2 — ปูเรื่อง
 
-#### S03 · 5.9–9.5 · 🖼 (กล้องนิ่ง) style anchor ฝั่งห้อง
+#### S03 · 5.9–10 · 🖼 (กล้องนิ่ง) style anchor ฝั่งห้อง
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `refs/living_evening.png`, Image 3 = `refs/props_sheet.png`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the living room, Image 3 shows the props. A medium-wide shot from a corner of the room, slightly diagonal: BAITOEY sits cross-legged on the teal sofa, the yellow phone at her left ear, typing on the laptop on her lap with her right hand. Her head is at about 42% from the left and 27% from the top. On the coffee table in front of her lies the dark grey phone. In the background by the front door, the car key hangs on its wall hook, small and not emphasised. Lights on, dry floor, warm window light. KEEP SCREEN FRAME NO-TEXT
 ```
 ตัวเรนเดอร์: ป้าย "ใบเตย" ที่ (0.42, 0.18)
 
-#### S04 · 9.5–13.3 · 🖼 (ดันกล้องเข้าช้าๆ) ช็อตเบาะแส ใช้ซ้ำใน S13 และ S17
+#### S04 · 10–14.45 · 🖼 (ดันกล้องเข้าช้าๆ) ช็อตเบาะแส ใช้ซ้ำใน S13 และ S17
 Image 1 = `refs/kitchen_evening.png`, Image 2 = `../scene01/refs/mom_sheet.png`, Image 3 = `shots/S02.png`
 
 ต้องอ่านรู้เรื่องได้เอง และเว้น **1/3 บนให้มืดและว่าง** สำหรับนาฬิกาใหญ่ของ S13 (กล่องราว x 0.27–0.73, y 0.19–0.31)
@@ -112,7 +112,7 @@ STYLE. Image 1 is the kitchen, Image 2 is MOM (only her sarong, feet and hand ar
 ```
 ตัวเรนเดอร์: `caption_shade` ไม่มีกราฟิกเน้นใดๆ
 
-#### S05 · 13.3–18.3 · 🖼 (ถอยกล้องออกช้าๆ)
+#### S05 · 14.45–19.55 · 🖼 (ถอยกล้องออกช้าๆ)
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `shots/S03.png`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the same room and art style. A side view, half-body: BAITOEY on the teal sofa, the phone at her ear, eyes on the laptop on her lap; the laptop's pale blue glow lights her cheek, warm amber window light behind her. Her head is at about 40% from the left and 24% from the top; the laptop and her hands are in the lower half. Relaxed, half-listening. Leave room around her for a slow pull-back. KEEP SCREEN FRAME NO-TEXT
@@ -121,7 +121,7 @@ STYLE. Image 1 is BAITOEY, Image 2 is the same room and art style. A side view, 
 
 ### ช่วง 3 — ไต่ระดับ
 
-#### S06 · 18.3–22.1 · 🎬 (นิ้วคลาย)
+#### S06 · 19.55–23.5 · 🎬 (นิ้วคลาย)
 Image 1 = `../scene01/refs/mom_sheet.png`, Image 2 = `shots/S02.png`
 ```
 STYLE. Image 1 is MOM (only her hand and sleeve are seen), Image 2 is the kitchen and art style. A close-up from the side of the wooden table edge with the red-and-cream checkered tablecloth: MOM's left hand grips the table edge, fingers curled over it, at about 40–55% from the top. Behind, softly blurred: the rice cooker and the thermos. No face. Warm orange light. SAFE FRAME NO-TEXT
@@ -133,7 +133,7 @@ The fingers of the hand on the table edge very slowly loosen, one by one, until 
 Negative เพิ่ม: `hand falling, arm dropping, trembling, shaking, face, body falling`
 ตัวเรนเดอร์: `clip_fit: fit` และ `caption_shade`
 
-#### S07 · 22.1–26.0 · 🎬 (หยุดนิ่ง) ภาพนี้เป็นพื้นหลังการ์ด 1 ด้วย
+#### S07 · 23.5–27.95 · 🎬 (หยุดนิ่ง) ภาพนี้เป็นพื้นหลังการ์ด 1 ด้วย
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `shots/S03.png`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the same room and art style. A frontal half-body shot of BAITOEY on the sofa, the yellow phone at her left ear, her right hand resting on the laptop keyboard on her lap; her head tilted a little, shoulders loose, mid soft laugh. Her head is centred at about 22% from the top. Warm room, a little dimmer behind her. KEEP SCREEN FRAME NO-TEXT
@@ -145,10 +145,10 @@ The young woman slowly straightens her back and lifts her right hand off the lap
 Negative เพิ่ม: `talking, standing up, walking, phone leaving her ear`
 ตัวเรนเดอร์ใช้ 3.9 วินาทีแรกของคลิป ถ้าจังหวะหยุดช้ากว่า 23.8 มาก ใส่ `clip_speed` 1.3
 
-#### S08 · 26.0–29.4 · 🃏 การ์ด 1 B.E.F.A.S.T.
+#### S08 · 27.95–31.35 · 🃏 การ์ด 1 B.E.F.A.S.T.
 พื้นหลัง S07 เบลอ แถว S และ A เน้นขึ้นที่ +0.3 และ +1.0 วินาที ตามซับ #15
 
-#### S09 · 29.4–31.3 · 🎬 (คว้ากุญแจ)
+#### S09 · 31.35–33.3 · 🎬 (คว้ากุญแจ)
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `refs/living_evening.png`, Image 3 = `refs/props_sheet.png`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the room, Image 3 shows the car key. A close-up beside the front door: the car key with its small black fob hangs on the brass wall hook at about 40% from the top, and BAITOEY's right hand reaches in, fingers just about to close around it. At the left edge of the frame, cut off: her shoulder, her black hair and the yellow phone at her ear, no full face. Warm amber evening light. KEEP FRAME NO-TEXT
@@ -162,21 +162,21 @@ Negative เพิ่ม: `walking, door opening, face, extra hands`
 
 ### ช่วง 4 — หันเห
 
-#### S10 · 31.3–34.5 · 🖼 (กล้องนิ่ง)
+#### S10 · 33.3–36.6 · 🖼 (กล้องนิ่ง)
 Image 1 = `../scene01/refs/mom_sheet.png`, Image 2 = `shots/S02.png`
 ```
 STYLE. Image 1 is MOM, Image 2 is the kitchen and art style. A half-body shot from behind and to her right side: MOM's permed hair, her shoulder and the old phone at her right ear; she stands up straight, head lifted a little, and her left hand lies flat on the checkered tablecloth. Her head is at about 50% from the left and 25% from the top. The orange light is a little warmer and brighter than before. Relieved, at ease. KEEP SAFE FRAME NO-TEXT
 ```
 ตัวเรนเดอร์: `caption_shade`
 
-#### S11 · 34.5–38.1 · 🖼 (กล้องนิ่ง) ข้อยกเว้นของ SCREEN: ปุ่มแดงอยู่ในภาพ
+#### S11 · 36.6–40.2 · 🖼 (กล้องนิ่ง) ข้อยกเว้นของ SCREEN: ปุ่มแดงอยู่ในภาพ
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `refs/props_sheet.png`, Image 3 = `shots/S03.png`
 ```
 STYLE. Image 1 is BAITOEY (hands, skin tone, mint sleeve), Image 2 shows the yellow phone, Image 3 is the room and art style. A close-up: BAITOEY's left hand holds the yellow phone upright with its screen facing the camera; the screen fills the upper half of the frame, centred, from about 8% to 52% from the top. The screen is a plain glowing dark blue-grey field; the only thing on it is one plain round red button (#D64545) near its bottom edge, with no icon or symbol. Her thumb hovers just above the red button without touching it. In the bottom-right corner, her right hand hangs with the car key ring hooked on one finger. Soft blur of the room behind. FRAME NO-TEXT
 ```
 ตัวเรนเดอร์วาด "แม่" (0.5, 0.15) และ "17:34" ตัวใหญ่ (0.5, 0.25) เฉพาะครึ่งบนของจอ ไม่ทับปุ่มกับนิ้วโป้ง (ระดับเดียวกับนาฬิกาใน S13)
 
-#### S12 · 38.1–40.4 · 🎬 (เอื้อมหาไม้กวาด แล้วภาพค้าง)
+#### S12 · 40.2–42.65 · 🎬 (เอื้อมหาไม้กวาด แล้วภาพค้าง)
 Image 1 = `../scene01/refs/mom_sheet.png`, Image 2 = `refs/kitchen_evening.png`, Image 3 = `shots/S02.png`
 ```
 STYLE. Image 1 is MOM, Image 2 is the kitchen, Image 3 is the art-style reference. A medium shot from behind MOM: she stands with her back to the camera, her left arm close to her side, her right hand starting to reach toward the broom leaning against the wall on the right. The back of her head is at about 45% from the left and 22% from the top. At the bottom of the frame, on the floor, the same small glass shards and tea puddle. No face. Warm orange light. KEEP SAFE FRAME NO-TEXT
@@ -190,43 +190,43 @@ Negative เพิ่ม: `turning around, face, stumbling, falling, walking`
 
 ### ช่วง 5 — หักมุม
 
-#### S13 · 40.4–45.9 · 🖼 ใช้ภาพ S04 (ไม่ต้องสร้างภาพ)
+#### S13 · 42.65–48.15 · 🖼 ใช้ภาพ S04 (ไม่ต้องสร้างภาพ)
 ตัวเรนเดอร์ทำทั้งหมด: แฟลชขาว, ภาพ S04 ย้อมเย็น (`tint`) ขอบมืด (`edge` สีดำ), `tilt_down_push` ดันเข้าหาเศษแก้ว และนาฬิกาใหญ่ที่ (0.5, 0.25) แสดง 17:34 แล้วหมุนย้อนช่วง 42.4–43.4 (เป็นสีเหลืองระหว่างหมุน) ไปค้างที่ 16:00 ถ้านาฬิกาทับมือแม่ในภาพจริง ขยับ `at` แนวตั้งในช่วง 0.22–0.28
 
 ### ช่วง 6 — บทเรียน
 
-#### S14 · 45.9–47.9 · 🖼 (กล้องนิ่ง)
+#### S14 · 48.15–50.2 · 🖼 (กล้องนิ่ง)
 Image 1 = `refs/props_sheet.png`, Image 2 = `../scene01/refs/baitoey_sheet.png`, Image 3 = `shots/S01.png`
 ```
 STYLE. Image 1 shows the props, Image 2 is BAITOEY (hands, skin tone, mint sleeve), Image 3 is the same coffee table and art style. A close-up from above at an angle onto the coffee table: the car key lies on the wood beside the laptop, just put down, at about 30% from the left and 80% from the top. BAITOEY's right hand lifts the dark grey phone with no case, its screen lit and facing the camera, centred at about 55% from the left and 36% from the top. At the top edge of the frame her left hand still holds the yellow phone, its screen lit too: the call is still on. SCREEN FRAME NO-TEXT
 ```
 ตัวเรนเดอร์วาด "1669" บนจอเครื่องสีเทาที่ (0.55, 0.34) ตั้งแต่ +0.3 วินาที (หลังเสียงกุญแจ)
 
-#### S15 · 47.9–51.4 · 🖼 (ดันกล้องเข้าช้าๆ) ภาพนี้เป็นพื้นหลังการ์ด 2 ด้วย
+#### S15 · 50.2–54.15 · 🖼 (ดันกล้องเข้าช้าๆ) ภาพนี้เป็นพื้นหลังการ์ด 2 ด้วย
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `refs/props_sheet.png`, Image 3 = `shots/S03.png`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 shows the props, Image 3 is the room and art style. A frontal half-body shot: BAITOEY stands in the middle of the living room, the dark grey phone at her right ear, and in her left hand the yellow phone held at chest level with its screen lit, on speaker. Her head is centred at about 20% from the top. Still, focused, calm. Behind her, softly blurred, the car key lies on the coffee table. KEEP SCREEN FRAME NO-TEXT
 ```
 
-#### S16 · 51.4–57.6 · 🃏 การ์ด 2 (4 ชั่วโมง 30 นาที)
+#### S16 · 54.15–60.35 · 🃏 การ์ด 2 (4 ชั่วโมง 30 นาที)
 พื้นหลังคือ S15 เบลอ แถบสีแดงหนึ่งแถบ ไม่มีป้ายและตัวเลข วิ่งราว 4.5 วินาทีจนเต็ม ไม่ซอยช็อต
 
-#### S17 · 57.6–59.6 · 🖼 ใช้ภาพ S04 (ไม่ต้องสร้างภาพ)
+#### S17 · 60.35–62.35 · 🖼 ใช้ภาพ S04 (ไม่ต้องสร้างภาพ)
 ตัวเรนเดอร์: `image_from: S04` โทนส้มตามเดิม กล้องนิ่ง นาฬิกา 16:00 ขนาด 0.09 ค้างนิ่งที่ (0.5, 0.24) และ `caption_shade`
 
-#### S18 · 59.6–63.1 · 🖼 (ดันกล้องเข้าช้าๆ) องค์ประกอบเดียวกับ S20 และเป็นพื้นหลังการ์ด 3
+#### S18 · 62.35–65.85 · 🖼 (ดันกล้องเข้าช้าๆ) องค์ประกอบเดียวกับ S20 และเป็นพื้นหลังการ์ด 3
 Image 1 = `../scene01/refs/mom_sheet.png`, Image 2 = `refs/kitchen_evening.png`, Image 3 = `shots/S02.png`
 ```
 STYLE. Image 1 is MOM, Image 2 is the kitchen, Image 3 is the art-style reference. A medium-wide shot of the kitchen: MOM sits upright on the wooden chair beside the table, the phone at her right ear, her left hand resting on her lap, looking fine and calm. Her head is at about 60% from the left and 27% from the top, turned slightly toward the window. The kitchen window is on the back wall at the upper left (about 8–42% from the left and 10–38% from the top), dusk outside turning dark blue. The broom still leans against the wall, unused; the small glass shards are still on the floor. Warm orange light. KEEP SAFE FRAME NO-TEXT
 ```
 ตัวเรนเดอร์: `caption_shade`
 
-#### S19 · 63.1–67.2 · 🃏 การ์ด 3 (37,947 คน)
+#### S19 · 65.85–69.95 · 🃏 การ์ด 3 (37,947 คน)
 พื้นหลังคือ S18 เบลอ ตัวเลขนับขึ้นจาก 0 (`count_up`)
 
 ### ช่วง 7 — ปิดท้าย
 
-#### S20 · 67.2–70.8 · 🎬 (แสงกวาดผ่านหน้าต่าง ตัวเรนเดอร์จางดำท้ายช็อต)
+#### S20 · 69.95–73.55 · 🎬 (แสงกวาดผ่านหน้าต่าง ตัวเรนเดอร์จางดำท้ายช็อต)
 **Nano Banana (ไม่บังคับ → `shots/S20.png`)** แก้จากภาพ S18 ในแชตเดิม ถ้าข้าม ตัวเรนเดอร์ใช้ S18 แทน (`image_from`)
 ```
 Edit this image: the sky outside the window is now fully dark blue, and MOM has turned her head toward the window, still sitting calmly with the phone at her ear. No people and no vehicle outside. Keep everything else exactly the same. NO-TEXT

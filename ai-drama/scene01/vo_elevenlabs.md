@@ -10,6 +10,7 @@ Opus สร้างเสียงผ่าน API ให้ครบ 40 แถ
 | ใบเตย | Mira | `0DvLL27RgqOF54UAnhGx` | 0.5 |
 | แม่ | Tatar | `tBiVUbaPjPf0J5lIPaQq` | 0.5 |
 | ลุงสม | Tonce | `yq05eeRaHPMGuWTVpqeP` | 0.0 |
+| ปลายสาย (มิจฉาชีพ scene03) | Mr.Phonradej | `gGniopyUj02biRpcsn7K` | 0.5 |
 
 วิธีที่ใช้
 1. สร้างทีละแถวซับด้วยรุ่น `eleven_v3` และ `language_code: th`
