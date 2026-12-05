@@ -62,7 +62,8 @@
       0.2
      ]
     }
-   ]
+   ],
+   "caption_shade": true
   },
   {
    "id": "S05",
@@ -232,7 +233,8 @@
    "scene": "living",
    "move": "push_in_slow",
    "label": "[ควรทำตั้งแต่แรก] พื้นแห้ง มือแห้งดึงปลั๊กตู้เย็นออกจากปลั๊กพ่วง",
-   "clip_fit": "fit"
+   "clip_fit": "fit",
+   "caption_shade": true
   },
   {
    "id": "S18b",
@@ -241,7 +243,8 @@
    "scene": "living",
    "move": "push_in_slow",
    "label": "[ควรทำตั้งแต่แรก] มือยกปลั๊กพ่วงสีส้มขึ้นวางบนชั้นสูง",
-   "clip_fit": "fit"
+   "clip_fit": "fit",
+   "caption_shade": true
   },
   {
    "id": "S18c",

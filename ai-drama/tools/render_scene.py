@@ -292,8 +292,28 @@ def still_source(shot, W, H, base):
     return img, True
 
 
+_SHADE = {}
+
+
+def caption_shade(fr, W, H, strength):
+    """Soft dark band behind the subtitle rows, for bright shots where yellow/white text loses contrast."""
+    key = (W, H, strength)
+    if key not in _SHADE:
+        col = Image.new("L", (1, H), 0)
+        top, mid, bot = 0.54 * H, 0.64 * H, 0.74 * H
+        for y in range(H):
+            if top < y < bot:
+                k = 1 - abs(y - mid) / (mid - top if y < mid else bot - mid)
+                col.putpixel((0, y), int(255 * strength * (3 * k * k - 2 * k * k * k)))
+        _SHADE[key] = col.resize((W, H))
+    return Image.composite(Image.new("RGB", (W, H), (8, 10, 18)), fr.convert("RGB"), _SHADE[key])
+
+
 def draw_overlays(fr, shot, W, H):
     """Graphics AI image models can't do reliably: Thai name tags, dashed 'don't go' line."""
+    if shot.get("caption_shade"):
+        s = shot["caption_shade"]
+        fr = caption_shade(fr, W, H, 0.55 if s is True else float(s))
     ov = shot.get("overlays") or []
     if not ov:
         return fr
