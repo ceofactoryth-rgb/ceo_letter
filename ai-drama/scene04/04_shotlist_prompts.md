@@ -226,7 +226,7 @@ STYLE. Image 1 is MOM, Image 2 is the kitchen, Image 3 is the art-style referenc
 
 ### ช่วง 7 — ปิดท้าย
 
-#### S20 · 69.95–73.55 · 🎬 (แสงกวาดผ่านหน้าต่าง ตัวเรนเดอร์จางดำท้ายช็อต)
+#### S20 · 69.95–73.95 · 🎬 (แสงกวาดผ่านหน้าต่าง ตัวเรนเดอร์จางดำท้ายช็อต)
 **Nano Banana (ไม่บังคับ → `shots/S20.png`)** แก้จากภาพ S18 ในแชตเดิม ถ้าข้าม ตัวเรนเดอร์ใช้ S18 แทน (`image_from`)
 ```
 Edit this image: the sky outside the window is now fully dark blue, and MOM has turned her head toward the window, still sitting calmly with the phone at her ear. No people and no vehicle outside. Keep everything else exactly the same. NO-TEXT

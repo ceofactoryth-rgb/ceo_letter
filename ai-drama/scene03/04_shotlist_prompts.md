@@ -222,7 +222,7 @@ STYLE. Image 1 is BAITOEY, Image 2 is the room layout, Image 3 shows the same st
 
 ### ช่วง 7 — ปิดท้าย
 
-#### S20 · 67.1–71.2 · 🖼 กล้องถอยออก · ป้าย "ลุงสม" ที่ (0.55, 0.20) · ตัวเรนเดอร์จางดำท้ายช็อต
+#### S20 · 67.1–71.6 · 🖼 กล้องถอยออก · ป้าย "ลุงสม" ที่ (0.55, 0.20) · ตัวเรนเดอร์จางดำท้ายช็อต
 **Nano Banana** · Image 1 = `../scene01/refs/uncle_som_sheet.png`, Image 2 = `../scene01/refs/baitoey_sheet.png`, Image 3 = `../scene01/refs/living_master.png`
 ```
 STYLE. Image 1 is UNCLE SOM, Image 2 is BAITOEY, Image 3 shows the house and its front door. A view from inside the house through the open front door at night; outside: ALLEY-DRY. UNCLE SOM stands just outside the doorway, his torch beam pointing down at the ground, his other hand holding up a small phone with a dark, switched-off screen to show her. Sheepish, telling a story. His head is at about 55% from the left and 30% from the top. At the bottom edge of the frame, the back of BAITOEY's shoulder and hair as she turns to look, below 70% of the frame height, no face. KEEP FRAME NO-TEXT
