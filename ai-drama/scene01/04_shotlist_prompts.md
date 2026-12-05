@@ -325,7 +325,7 @@ STYLE. Image 1 is BAITOEY, Image 2 is the room, flooded again (present time). A 
 
 ### ช่วง 7 — ปิดท้าย
 
-#### S20b · 70.0–71.9 · 🎬 (ตัวเรนเดอร์จางดำท้ายช็อตให้เอง)
+#### S20b · 70.0–72.4 · 🎬 (ตัวเรนเดอร์จางดำท้ายช็อตให้เอง)
 **Nano Banana** · Image 1 = `baitoey_sheet`, Image 2 = S16
 ```
 STYLE. Same room and art style as Image 2. A medium-wide shot: two warm rescue-team torch beams shine in through the open front door, crossing the wall and falling across BAITOEY (Image 1) sitting on the stairs. Rain easing outside. KEEP FRAME NO-TEXT
