@@ -37,6 +37,8 @@ PALETTES = {
     "living": ((0x1B, 0x24, 0x40), (0x2A, 0x4A, 0x55)),
     "alley": ((0x14, 0x1C, 0x30), (0x2D, 0x41, 0x47)),
     "kitchen": ((0x5A, 0x34, 0x1E), (0xE7, 0xA3, 0x5A)),
+    "kitchen_bt": ((0x1E, 0x26, 0x3A), (0x3A, 0x4A, 0x52)),
+    "phone": ((0x10, 0x14, 0x22), (0x3A, 0x4E, 0x66)),
     "card": ((0x1A, 0x1F, 0x2E), (0x30, 0x38, 0x4A)),
     "black": ((0x08, 0x0A, 0x10), (0x12, 0x15, 0x1E)),
 }
@@ -46,6 +48,9 @@ RED = (0xD6, 0x45, 0x45)
 CREAM = (0xF4, 0xEF, 0xE4)
 INK = (0x24, 0x26, 0x30)
 MAROON = (0x8E, 0x2B, 0x2B)
+GREEN = (0x3F, 0xB5, 0x6E)
+NAMED = {"white": WHITE, "yellow": YELLOW, "red": RED, "cream": CREAM, "ink": INK, "maroon": MAROON,
+         "green": GREEN, "black": (0, 0, 0), "blue": (0x4A, 0x7F, 0xA8), "cold": (0x50, 0x6E, 0xAA)}
 LIBASS_SCALE = 0.63  # measured: libass/PIL rendered width ratio for Kanit
 
 
@@ -95,6 +100,19 @@ def wrap(draw, text, font, max_w):
         if cur:
             lines.append(cur)
     return lines
+
+
+def rgba(c, alpha=255):
+    """Colour from a name ("white", "maroon"…) or a [r, g, b(, a)] list."""
+    if isinstance(c, str):
+        return NAMED[c] + (alpha,)
+    c = tuple(int(v) for v in c)
+    return c if len(c) == 4 else c + (alpha,)
+
+
+def mix(a, b, k):
+    """Blend colour a toward b by k (0 = a, 1 = b)."""
+    return tuple(int(a[i] + (b[i] - a[i]) * k) for i in range(3))
 
 
 def ease(t, kind="smooth"):
@@ -174,30 +192,60 @@ def card_background(W, H, base=None):
 BAR_COLORS = {"blue": (0x4A, 0x7F, 0xA8), "orange": (0xE5, 0x8A, 0x3C), "red": RED, "grey": (0x9A, 0x96, 0x8E)}
 
 
+def count_up(text, k):
+    """Animate the first number in text (e.g. "37,947 คน") from 0 to its value; k = 0..1."""
+    import re
+    mt = re.search(r"\d[\d,]*", text)
+    if not mt or k >= 1:
+        return text
+    digits = mt.group().replace(",", "")
+    v = round(int(digits) * k)
+    s = f"{v:,}" if "," in mt.group() else str(v)
+    return text[:mt.start()] + s + text[mt.end():]
+
+
 def card_panel(card, W, sec):
-    """House-style infographic card. `sec` = seconds since the card appeared (drives bar growth)."""
+    """House-style infographic card. `sec` = seconds since the card appeared.
+
+    Timed options (seconds since the card appeared):
+      reveal   [t1, t2, …]  body paragraph 2, 3, … (split on "\\n") fades in at t1, t2, …
+      rows[i].hl_at          row i gets a highlight band from that time
+      count_up true          the first number in "big" counts up from 0 (0.35–1.35 s)
+      compact  true          shorter rows for long lists (e.g. 6 rows)
+      bars[i].show_value     false hides the % at the end of a bar
+    """
     m = int(W * 0.08)
     cw = W - 2 * m
     p = int(W * 0.055)
     inner = cw - 2 * p
+    compact = card.get("compact", False)
     f_tag = ImageFont.truetype(FONT_SEMI, int(W * 0.030))
     f_title = ImageFont.truetype(FONT_BOLD, int(W * 0.050))
     f_big = ImageFont.truetype(FONT_BOLD, int(W * 0.150))
-    f_rowbig = ImageFont.truetype(FONT_BOLD, int(W * 0.085))
+    f_rowbig = ImageFont.truetype(FONT_BOLD, int(W * (0.062 if compact else 0.085)))
     f_body = ImageFont.truetype(FONT_MED, int(W * 0.038))
     f_row = ImageFont.truetype(FONT_MED, int(W * 0.033))
     f_src = ImageFont.truetype(FONT_MED, int(W * 0.026))
     md = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     title_l = wrap(md, card.get("title", ""), f_title, inner)
-    big_l = wrap(md, card.get("big", ""), f_big, inner) if card.get("big") else []
-    body_l = wrap(md, card.get("body", ""), f_body, inner)
+    big_text = card.get("big", "")
+    big_l = wrap(md, big_text, f_big, inner) if big_text else []
+    if big_l and card.get("count_up"):
+        k = ease((sec - 0.35) / 1.0)
+        big_l = [count_up(ln, k) for ln in big_l]
+    # body paragraphs keep their index so later ones can be revealed on cue
+    body_l = [(pi, ln) for pi, para in enumerate(card.get("body", "").split("\n")) if para
+              for ln in wrap(md, para, f_body, inner)]
+    reveal = [0.0] + list(card.get("reveal", []))
     src_l = wrap(md, card.get("source", ""), f_src, inner)
     rows = card.get("rows", [])
-    row_label_w = inner - int(W * 0.25)
+    row_x = int(W * (0.12 if compact else 0.25))
+    row_label_w = inner - row_x
     row_ls = [wrap(md, r.get("text", ""), f_row, row_label_w) for r in rows]
     bars = card.get("bars", [])
     lh_t, lh_big, lh_b, lh_s = int(W * 0.068), int(W * 0.17), int(W * 0.054), int(W * 0.038)
-    row_h = [max(int(W * 0.105), len(ls) * int(W * 0.045) + int(W * 0.02)) for ls in row_ls]
+    row_min = int(W * (0.068 if compact else 0.105))
+    row_h = [max(row_min, len(ls) * int(W * 0.045) + int(W * 0.02)) for ls in row_ls]
     h = (p + int(W * 0.075) + len(title_l) * lh_t + len(big_l) * lh_big + len(body_l) * lh_b + sum(row_h)
          + len(bars) * int(W * 0.085) + int(W * 0.035) + len(src_l) * lh_s + p + 11)
     panel = Image.new("RGBA", (cw, h), (0, 0, 0, 0))
@@ -218,24 +266,31 @@ def card_panel(card, W, sec):
     for ln in big_l:
         pd.text((p, y - int(W * 0.01)), ln, font=f_big, fill=RED)
         y += lh_big
-    for ln in body_l:
-        pd.text((p, y), ln, font=f_body, fill=(0x3A, 0x3D, 0x48))
+    for pi, ln in body_l:
+        k = ease((sec - reveal[min(pi, len(reveal) - 1)]) / 0.3) if pi else 1.0
+        if k > 0:  # unrevealed paragraphs keep their space so the card never jumps
+            pd.text((p, y), ln, font=f_body, fill=mix(CREAM, (0x3A, 0x3D, 0x48), k))
         y += lh_b
     for rw, ls, rh in zip(rows, row_ls, row_h):
+        if rw.get("hl_at") is not None and sec >= rw["hl_at"]:
+            k = ease((sec - rw["hl_at"]) / 0.3)
+            pd.rounded_rectangle([p - int(W * 0.015), y + 2, cw - p + int(W * 0.005), y + rh - 2],
+                                 radius=int(W * 0.015), fill=mix(CREAM, (0xF6, 0xDC, 0x8E), k) + (255,))
         pd.text((p, y + rh / 2), rw.get("big", ""), font=f_rowbig, fill=RED, anchor="lm")
         ty = y + rh / 2 - len(ls) * int(W * 0.045) / 2
         for ln in ls:
-            pd.text((p + int(W * 0.25), ty), ln, font=f_row, fill=INK)
+            pd.text((p + row_x, ty), ln, font=f_row, fill=INK)
             ty += int(W * 0.045)
         y += rh
     if bars:
         vmax = max(b.get("max", 100) for b in bars)
-        grow = ease((sec - 0.35) / 0.9)
-        lab_w = int(W * 0.16)
+        grow = ease((sec - 0.35) / card.get("bar_time", 0.9), "linear" if card.get("bar_time") else "smooth")
+        lab_w = int(W * 0.16) if any(b.get("label") for b in bars) else 0
+        val_w = int(W * 0.11) if any(b.get("show_value", True) for b in bars) else 0
         for b in bars:
             yc = y + int(W * 0.04)
             pd.text((p, yc), b.get("label", ""), font=f_row, fill=INK, anchor="lm")
-            x0, x1 = p + lab_w, cw - p - int(W * 0.11)
+            x0, x1 = p + lab_w, cw - p - val_w
             pd.rounded_rectangle([x0, yc - int(W * 0.016), x1, yc + int(W * 0.016)], radius=int(W * 0.016),
                                  fill=(0xE4, 0xDC, 0xCC))
             xf = x0 + (x1 - x0) * b["value"] / vmax * grow
@@ -243,7 +298,8 @@ def card_panel(card, W, sec):
                 xf = max(xf, x0 + int(W * 0.032))  # small values still show a visible stub
                 pd.rounded_rectangle([x0, yc - int(W * 0.016), xf, yc + int(W * 0.016)], radius=int(W * 0.016),
                                      fill=BAR_COLORS.get(b.get("color", "blue"), RED))
-            pd.text((cw - p, yc), f'{round(b["value"] * grow)}%', font=f_row, fill=INK, anchor="rm")
+            if b.get("show_value", True):
+                pd.text((cw - p, yc), f'{round(b["value"] * grow)}%', font=f_row, fill=INK, anchor="rm")
             y += int(W * 0.085)
     y += int(W * 0.02)
     pd.line([(p, y), (cw - p, y)], fill=(0xD8, 0xD0, 0xC0), width=2)
@@ -309,29 +365,131 @@ def caption_shade(fr, W, H, strength):
     return Image.composite(Image.new("RGB", (W, H), (8, 10, 18)), fr.convert("RGB"), _SHADE[key])
 
 
-def draw_overlays(fr, shot, W, H):
-    """Graphics AI image models can't do reliably: Thai name tags, dashed 'don't go' line."""
+_EDGE = {}
+
+
+def edge_glow(fr, W, H, color, strength):
+    """Colour creeping in from the frame edges (e.g. maroon for danger), stronger than the global vignette."""
+    key = (W, H, strength)
+    if key not in _EDGE:
+        sw, sh = 64, 114
+        m = Image.new("L", (sw, sh), 0)
+        for y in range(sh):
+            for x in range(sw):
+                r = math.hypot((x + 0.5) / sw * 2 - 1, (y + 0.5) / sh * 2 - 1) / math.sqrt(2)
+                k = max(0.0, min(1.0, (r - 0.42) / 0.5))
+                m.putpixel((x, y), int(255 * strength * k * k * (3 - 2 * k)))
+        _EDGE[key] = m.resize((W, H), Image.BICUBIC)
+    return Image.composite(Image.new("RGB", (W, H), rgba(color)[:3]), fr.convert("RGB"), _EDGE[key])
+
+
+def font_for(o, W, default=0.05):
+    face = {"bold": FONT_BOLD, "semi": FONT_SEMI, "med": FONT_MED}[o.get("font", "bold")]
+    return ImageFont.truetype(face, max(8, int(W * o.get("size", default))))
+
+
+def draw_clock(d, o, W, H, t):
+    """Digital clock "HH:MM" in fixed-width digit cells; optional roll from "from" to "to" during roll=[a, b]."""
+    def mins(s):
+        hh, mm = s.split(":")
+        return int(hh) * 60 + int(mm)
+    a, b = o.get("roll", [0, 0])
+    m0 = mins(o["from"])
+    m1 = mins(o.get("to", o["from"]))
+    rolling = a <= t < b and m0 != m1
+    k = ease((t - a) / max(0.01, b - a)) if t >= a else 0.0
+    v = round(m0 + (m1 - m0) * k)
+    text = f"{v // 60 % 24:02d}:{v % 60:02d}"
+    f = font_for(o, W, 0.13)
+    cell = max(d.textlength(c, font=f) for c in "0123456789")
+    colon = d.textlength(":", font=f)
+    tw = cell * 4 + colon
+    x, y = o["at"][0] * W, o["at"][1] * H
+    fs = f.size
+    if o.get("box", True):
+        pw, ph = tw + fs * 0.7, fs * 1.25
+        d.rounded_rectangle([x - pw / 2, y - ph / 2, x + pw / 2, y + ph / 2], radius=fs * 0.28,
+                            fill=rgba(o.get("box_color", [10, 12, 20, 200])))
+    col = rgba(o.get("roll_color", "yellow")) if rolling else rgba(o.get("color", "white"))
+    cx = x - tw / 2
+    for c in text:
+        w = colon if c == ":" else cell
+        d.text((cx + w / 2, y), c, font=f, fill=col, anchor="mm")
+        cx += w
+
+
+def draw_overlays(fr, shot, W, H, t=0.0):
+    """Graphics AI image models can't do reliably: Thai name tags, dashed 'don't go' line, screen text, clocks.
+
+    Every overlay may carry "t0"/"t1" (seconds from the shot start) to show it only in that window.
+    """
     if shot.get("caption_shade"):
         s = shot["caption_shade"]
         fr = caption_shade(fr, W, H, 0.55 if s is True else float(s))
-    ov = shot.get("overlays") or []
+    ov = [o for o in (shot.get("overlays") or []) if o.get("t0", 0) <= t < o.get("t1", 1e9)]
+    for o in ov:
+        if o["type"] == "edge":
+            fr = edge_glow(fr, W, H, o.get("color", "maroon"), o.get("strength", 0.6))
+        elif o["type"] == "wash":
+            # pulsing colour light (e.g. ambulance red/blue through a window), optionally limited to a box
+            per = o.get("period", 0.7)
+            cols = o.get("colors", ["red", "blue"])
+            c = rgba(cols[int(t / per) % len(cols)])[:3]
+            a = o.get("alpha", 0.3) * (0.5 - 0.5 * math.cos(2 * math.pi * ((t / per) % 1)))
+            x0, y0, x1, y1 = o.get("box", [0, 0, 1, 1])
+            box = (int(x0 * W), int(y0 * H), int(x1 * W), int(y1 * H))
+            fr = fr.convert("RGB")
+            region = fr.crop(box)
+            rw, rh = region.size
+            fe = max(1, int(min(rw, rh) * o.get("feather", 0.3)))  # soft edges, so it reads as light, not a box
+            ramp = lambda i, n: min(1.0, (i + 0.5) / fe, (n - i - 0.5) / fe)
+            mk = Image.new("L", (rw, 1))
+            mk.putdata([int(255 * a * ramp(i, rw)) for i in range(rw)])
+            mv = Image.new("L", (1, rh))
+            mv.putdata([int(255 * ramp(i, rh)) for i in range(rh)])
+            from PIL import ImageChops
+            mask = ImageChops.multiply(mk.resize((rw, rh)), mv.resize((rw, rh)))
+            fr.paste(Image.composite(Image.new("RGB", (rw, rh), c), region, mask), box[:2])
+    ov = [o for o in ov if o["type"] not in ("edge", "wash")]
     if not ov:
         return fr
     fr = fr.convert("RGBA")
     layer = Image.new("RGBA", fr.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     for o in ov:
-        if o["type"] == "tag":
+        if o["type"] == "text":
+            f = font_for(o, W)
+            x, y = o["at"][0] * W, o["at"][1] * H
+            if o.get("box"):
+                l, tp, r, b = d.textbbox((x, y), o["text"], font=f, anchor=o.get("anchor", "mm"))
+                pad = f.size * 0.35
+                d.rounded_rectangle([l - pad, tp - pad, r + pad, b + pad], radius=f.size * 0.3,
+                                    fill=rgba(o["box"] if o["box"] is not True else [10, 12, 20, 190]))
+            d.text((x, y), o["text"], font=f, fill=rgba(o.get("color", "white")), anchor=o.get("anchor", "mm"))
+        elif o["type"] == "clock":
+            draw_clock(d, o, W, H, t)
+        elif o["type"] == "rect":
+            x0, y0, x1, y1 = o["box"]
+            d.rounded_rectangle([x0 * W, y0 * H, x1 * W, y1 * H], radius=o.get("radius", 0.02) * W,
+                                fill=rgba(o.get("color", "green")))
+        elif o["type"] == "dot":
+            x, y, r = o["at"][0] * W, o["at"][1] * H, o.get("r", 0.03) * W
+            d.ellipse([x - r, y - r, x + r, y + r], fill=rgba(o.get("color", "red")))
+        elif o["type"] == "tag":
             f = ImageFont.truetype(FONT_SEMI, int(W * 0.034))
             x, y = o["at"][0] * W, o["at"][1] * H
             tw = d.textlength(o["text"], font=f)
-            pw, ph = tw + W * 0.06, W * 0.058
-            d.line([(x, y + ph / 2), (x, y + ph / 2 + W * 0.045)], fill=(255, 255, 255, 200), width=3)
-            d.ellipse([x - 6, y + ph / 2 + W * 0.045 - 6, x + 6, y + ph / 2 + W * 0.045 + 6], fill=YELLOW + (255,))
+            # dot, gap and padding scale with W so the dot never overlaps the name at preview scale
+            pad, dot, gap, ph = W * 0.022, W * 0.013, W * 0.012, W * 0.058
+            pw = tw + 2 * pad + dot + gap
+            pin = W * 0.006
+            d.line([(x, y + ph / 2), (x, y + ph / 2 + W * 0.045)], fill=(255, 255, 255, 200), width=max(2, int(W * 0.003)))
+            d.ellipse([x - pin, y + ph / 2 + W * 0.045 - pin, x + pin, y + ph / 2 + W * 0.045 + pin], fill=YELLOW + (255,))
             d.rounded_rectangle([x - pw / 2, y - ph / 2, x + pw / 2, y + ph / 2], radius=ph / 2,
                                 fill=(250, 248, 240, 235))
-            d.ellipse([x - pw / 2 + W * 0.016, y - 7, x - pw / 2 + W * 0.016 + 14, y + 7], fill=YELLOW + (255,))
-            d.text((x + W * 0.008, y), o["text"], font=f, fill=INK, anchor="mm")
+            x0 = x - pw / 2 + pad
+            d.ellipse([x0, y - dot / 2, x0 + dot, y + dot / 2], fill=YELLOW + (255,))
+            d.text((x0 + dot + gap, y), o["text"], font=f, fill=INK, anchor="lm")
         elif o["type"] == "dashed_x":
             (x0, y0), (x1, y1) = [(a * W, b * H) for a, b in (o["from"], o["to"])]
             n = 18
@@ -599,7 +757,7 @@ def main():
         tn = int(fps * (0.5 if trans == "fade_black" else 0.18))
         hold = round((shot["freeze_at"] - shot["start"]) * fps) if shot.get("freeze_at") else n
         for i in range(n):
-            fr = draw_overlays(get(min(i, hold)), shot, W, H)
+            fr = draw_overlays(get(min(i, hold)), shot, W, H, i / fps)
             if trans == "fade_black" and i < tn:
                 fr = Image.blend(black, fr, i / tn)
             elif trans == "flash_white" and i < tn:
