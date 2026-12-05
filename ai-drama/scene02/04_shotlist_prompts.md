@@ -138,7 +138,7 @@ STYLE. Image 1: BAITOEY. Image 2: the same dark room. NIGHT-LIGHT. Side close-up
 ```
 ตัวเรนเดอร์ทำแสงจอกะพริบทุก 1 วินาทีเป็นจังหวะเครื่องสั่น ด้วย `wash` ในกรอบ [0.15, 0.24, 0.62, 0.50] ถ้าปากถุงในภาพจริงอยู่ที่อื่น ให้เลื่อน `box`
 
-#### S09 · 28.7–32.3 · 🎬 (ภาพนิ่งสำรอง: `pan_right`)
+#### S09 · 28.7–32.3 · 🖼 (`pan_right`) · เดิมเป็น 🎬 แต่ Wan ทำให้มือแตะฝาสวิตช์ จึงใช้ภาพนิ่ง
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `shots/S07.png`
 ```
 STYLE. Image 1: BAITOEY (hand and sleeve only). Image 2: the dark room. NIGHT-LIGHT. Side close-up flat along the cream wall: her hand slides right along the wall, orange light on the back of the hand. At the right edge, the plain white switch plate. Index finger extended, still a palm's width from the plate. Hand and plate at about 38–45% from the top. HANDS-OFF SAFE FRAME NO-TEXT
@@ -151,7 +151,7 @@ Negative เพิ่ม: `touching the switch, pressing, light turning on, glow
 
 ### ช่วง 4 — หันเห
 
-#### S10 · 32.3–35.2 · 🎬 (ภาพนิ่งสำรอง: นิ่ง)
+#### S10a · 32.3–34.4 · 🖼 (นิ่ง) · เดิมเป็น 🎬 แต่ Wan ให้ลุงยกบุหรี่ขึ้นสูบ จึงแยกเป็นภาพนิ่ง 2 ภาพ (S10a, S10b)
 Image 1 = `../scene01/refs/uncle_som_sheet.png`, Image 2 = `refs/alley_dry_master.png`, Image 3 = `shots/S06.png`
 ```
 STYLE. Image 1: UNCLE SOM. Image 2: the soi. Image 3: night style reference. ALLEY. SOM-02. Medium-wide full-body shot: UNCLE SOM, back from the corner shop with a small plain plastic bag, has stopped mid-step, nose lifted, sniffing, head turned toward BAITOEY's dark, wide-open door at the right edge. His lowered other hand holds a cigarette whose tip is a tiny dull orange dot: no flame, no smoke. Head at about 40% from the left, 30% from the top; feet near the bottom. KEEP SAFE FRAME NO-TEXT
@@ -162,8 +162,15 @@ The old man drops the cigarette and presses it out under his flip-flop; the oran
 ```
 Negative เพิ่ม: `flame, smoke cloud, sparks, walking away, torch beam, light beam` · ป้าย "ลุงสม" อยู่ที่ (0.40, 0.23) · ปรับ `clip_start` ให้จังหวะเหยียบตรง 34.2 ถ้าใช้ภาพนิ่ง เสียงรองเท้าใน 34.2–35.2 เล่าแทนได้
 
+#### S10b · 34.4–35.2 · 🖼 (นิ่ง) · ภาพแทรกเท้าเหยียบบุหรี่ ตัดตรงเสียงรองเท้าแตะ
+Image 1 = `../scene01/refs/uncle_som_sheet.png`, Image 2 = `shots/S10a.png`
+```
+STYLE. Image 1: UNCLE SOM (feet and flip-flops only). Image 2: the same soi at night. ALLEY. Low close-up at ground level on the dry asphalt in orange street light: his worn flip-flop pressing down on a cigarette butt. The tip is already dark: no glow, no smoke, no flame. The bottom of the small plastic bag hangs at the top edge. Flip-flop at about 50% from the top. SAFE FRAME NO-TEXT
+```
+Negative เพิ่ม: `flame, smoke, glowing tip, sparks, lighter` · ภาพนี้ต้องบอกชัดว่าบุหรี่ดับแล้ว เพราะเรื่องนี้คือแก๊สรั่ว
+
 #### S11 · 35.2–38.4 · 🖼 (`shake`)
-Image 1 = `../scene01/refs/uncle_som_sheet.png`, Image 2 = `shots/S10.png`
+Image 1 = `../scene01/refs/uncle_som_sheet.png`, Image 2 = `shots/S10a.png`
 ```
 STYLE. Image 1: UNCLE SOM. Image 2: the same soi. SOM-02. Slightly low-angle half-body shot: UNCLE SOM stands OUTSIDE right beside BAITOEY's door frame, one palm raised firmly in a stop gesture, shouting into the dark doorway (eyes wide, no mouth). Other hand empty at his side. Behind him the soi and the orange street lamp; the dark doorway fills the right edge. Head at about 40% from the left, 28% from the top. KEEP SAFE FRAME NO-TEXT
 ```
@@ -254,8 +261,8 @@ STYLE. Image 1: BAITOEY. Image 2: UNCLE SOM. Image 3: the same soi. ALLEY. SOM-0
 | โฟลเดอร์ | ไฟล์ |
 |---|---|
 | `refs/` | kitchen_bt_master, alley_dry_master |
-| `shots/` | S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12a, S13, S14, S16, S17, S19, S20b รวม 18 ภาพ |
-| `clips/` (Wan) | S09, S10, S14, S16, S17, S19 รวม 6 คลิป |
+| `shots/` | S01, S02, S03, S04, S05, S06, S07, S08, S09, S10a, S10b, S11, S12a, S13, S14, S16, S17, S19, S20b รวม 19 ภาพ |
+| `clips/` (Wan) | S14, S16, S17, S19 รวม 4 คลิป (S09 และ S10 ใช้ภาพนิ่ง เพราะ Wan ทำให้มือแตะสวิตช์ และให้ลุงสูบบุหรี่) |
 | `vo/` | 01–39 (`.wav`) |
 | `audio/` | `music.wav` และ `ambience.wav` ยาว 71.0 วินาที |
 
