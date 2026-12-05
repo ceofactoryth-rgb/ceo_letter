@@ -1,0 +1,161 @@
+{
+ "_note": "บทเสียงพากย์ ElevenLabs รายแถวซับ: speaker = n ผู้บรรยาย, b ใบเตย, m แม่, u ลุงสม, c ปลายสาย · คำใน [ ] คือคำสั่งอารมณ์ ไม่ถูกอ่านออกเสียง",
+ "lines": {
+  "01": {
+   "speaker": "n",
+   "text": "[calm, low voice, mysterious] ถ้าถึงบ้าน แล้วได้กลิ่นแก๊ส"
+  },
+  "02": {
+   "speaker": "n",
+   "text": "[serious, slow] อย่าเพิ่ง เปิดไฟ"
+  },
+  "03": {
+   "speaker": "n",
+   "text": "[quietly] ต่อให้บ้าน มืดแค่ไหน"
+  },
+  "04": {
+   "speaker": "n",
+   "text": "[calm, warmly] เช้านี้ ก่อนออกจากบ้าน"
+  },
+  "05": {
+   "speaker": "b",
+   "text": "[muttering to herself, quickly] ปิดไฟแล้ว ปิดพัดลมแล้ว"
+  },
+  "06": {
+   "speaker": "n",
+   "text": "[calm] คุณปิดครบ ทุกสวิตช์"
+  },
+  "07": {
+   "speaker": "n",
+   "text": "[casual] เรียบร้อย เหมือนทุกเช้า"
+  },
+  "08": {
+   "speaker": "m",
+   "text": "[warm, caring] ปิดบ้านดีแล้ว ใช่ไหมลูก"
+  },
+  "09": {
+   "speaker": "b",
+   "text": "[quickly, confident] ครบแล้วแม่ ไม่ต้องห่วง"
+  },
+  "10": {
+   "speaker": "n",
+   "text": "[calm, low voice] แล้วคุณก็ล็อกบ้านไปทั้งวัน"
+  },
+  "11": {
+   "speaker": "n",
+   "text": "[slow] สองทุ่ม คุณกลับถึงบ้าน"
+  },
+  "12": {
+   "speaker": "n",
+   "text": "[tense] เปิดประตู กลิ่นฉุนตีจมูก"
+  },
+  "13": {
+   "speaker": "b",
+   "text": "[annoyed, holding her nose] เหม็นอะไรเนี่ย ท่อตันเหรอ"
+  },
+  "14": {
+   "speaker": "n",
+   "text": "[calm] มืดสนิท เพราะคุณปิดไฟครบ"
+  },
+  "15": {
+   "speaker": "n",
+   "text": "[calm] โทรศัพท์สั่น แม่โทรมา"
+  },
+  "16": {
+   "speaker": "b",
+   "text": "[distracted, holding her nose] แป๊บนะแม่ ขอเปิดไฟก่อน"
+  },
+  "17": {
+   "speaker": "n",
+   "text": "[slow, low voice] คุณคิดว่าปัญหา คือความมืด"
+  },
+  "18": {
+   "speaker": "n",
+   "text": "[calm, cold] แค่เปิดไฟ ทุกอย่างก็จบ"
+  },
+  "19": {
+   "speaker": "n",
+   "text": "[calm] ข้างนอก มีคนได้กลิ่นเหมือนกัน"
+  },
+  "20": {
+   "speaker": "u",
+   "text": "[shouting, urgent] ใบเตย! อย่าเปิดไฟ!"
+  },
+  "21": {
+   "speaker": "u",
+   "text": "[shouting] แก๊สรั่ว! อย่าแตะสวิตช์!"
+  },
+  "22": {
+   "speaker": "n",
+   "text": "[whispers] เช้านี้คุณเช็กครบทุกอย่าง"
+  },
+  "23": {
+   "speaker": "n",
+   "text": "[serious, low voice] ยกเว้นเรื่องเดียว"
+  },
+  "24": {
+   "speaker": "n",
+   "text": "[calm, grave] ลูกบิดเตา ปิดไม่สนิท"
+  },
+  "25": {
+   "speaker": "n",
+   "text": "[grave, low voice] แก๊สรั่วอยู่ในบ้าน ทั้งวัน"
+  },
+  "26": {
+   "speaker": "n",
+   "text": "[slow] สวิตช์ที่คุณปิดเมื่อเช้า"
+  },
+  "27": {
+   "speaker": "n",
+   "text": "[grave, firm] คืนนี้ ห้ามแตะสักตัว"
+  },
+  "28": {
+   "speaker": "n",
+   "text": "[clear, informative] แก๊สรั่ว ห้ามเปิด ห้ามปิด"
+  },
+  "29": {
+   "speaker": "n",
+   "text": "[clear, informative] สวิตช์อาจเกิดประกายไฟ"
+  },
+  "30": {
+   "speaker": "u",
+   "text": "[loud but calm, giving instructions] ปิดวาล์วหัวถัง ปิดเตาก่อน"
+  },
+  "31": {
+   "speaker": "u",
+   "text": "[loud, clear] เปิดประตูหน้าต่างให้หมด"
+  },
+  "32": {
+   "speaker": "n",
+   "text": "[firm] ห้ามใช้พัดลม ไล่แก๊ส"
+  },
+  "33": {
+   "speaker": "n",
+   "text": "[clear, informative] แก๊สหุงต้ม หนักกว่าอากาศ"
+  },
+  "34": {
+   "speaker": "n",
+   "text": "[clear] ลอยต่ำ สะสมตามพื้น"
+  },
+  "35": {
+   "speaker": "n",
+   "text": "[caring] ออกมาข้างนอกก่อน"
+  },
+  "36": {
+   "speaker": "n",
+   "text": "[caring] แล้วค่อยใช้โทรศัพท์"
+  },
+  "37": {
+   "speaker": "n",
+   "text": "[serious] กลิ่นไม่หาย หรือมีไฟลุก"
+  },
+  "38": {
+   "speaker": "n",
+   "text": "[clear] โทร หนึ่ง เก้า เก้า"
+  },
+  "39": {
+   "speaker": "n",
+   "text": "[quietly, warmly] กดติดตาม กลับบ้านให้ปลอดภัย"
+  }
+ }
+}

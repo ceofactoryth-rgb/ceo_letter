@@ -1,0 +1,165 @@
+{
+ "_note": "บทเสียงพากย์ ElevenLabs รายแถวซับ: speaker = n ผู้บรรยาย, b ใบเตย, m แม่, u ลุงสม, c ปลายสาย · คำใน [ ] คือคำสั่งอารมณ์ ไม่ถูกอ่านออกเสียง",
+ "lines": {
+  "01": {
+   "speaker": "n",
+   "text": "[calm, low voice] ถ้าน้ำเข้าบ้านตอนตีหนึ่ง"
+  },
+  "02": {
+   "speaker": "n",
+   "text": "[calm, low voice] แล้วคุณอยู่คนเดียว"
+  },
+  "03": {
+   "speaker": "n",
+   "text": "[serious, slow] อย่าเพิ่งก้าวลงน้ำ"
+  },
+  "04": {
+   "speaker": "n",
+   "text": "[quietly, mysterious] จนกว่าจะรู้ว่าในน้ำมีอะไร"
+  },
+  "05": {
+   "speaker": "n",
+   "text": "[calm] คุณกำลังขนของขึ้นชั้นสอง"
+  },
+  "06": {
+   "speaker": "m",
+   "text": "[worried] ตู้เย็นล่ะลูก ยกขึ้นหรือยัง"
+  },
+  "07": {
+   "speaker": "m",
+   "text": "[worried, quickly] ปลั๊กล่ะ ถอดหรือยัง"
+  },
+  "08": {
+   "speaker": "b",
+   "text": "[tired, out of breath] ยกไม่ไหวหรอกแม่"
+  },
+  "09": {
+   "speaker": "b",
+   "text": "[dismissive] ปล่อยไว้แหละ ไม่เป็นไร"
+  },
+  "10": {
+   "speaker": "n",
+   "text": "[calm, slow] ทั้งซอยมืดหมดแล้ว"
+  },
+  "11": {
+   "speaker": "n",
+   "text": "[warmly] อย่างน้อยไฟบ้านคุณยังติด"
+  },
+  "12": {
+   "speaker": "n",
+   "text": "[low voice] น้ำท่วมชั้นล่างหมดแล้ว"
+  },
+  "13": {
+   "speaker": "n",
+   "text": "[tense] คุณกลัวงู กลัวขโมย"
+  },
+  "14": {
+   "speaker": "n",
+   "text": "[tense] กลัวน้ำจะขึ้นไม่หยุด"
+  },
+  "15": {
+   "speaker": "n",
+   "text": "[clear, informative] น้ำเชี่ยวแค่สิบห้าเซนติเมตร"
+  },
+  "16": {
+   "speaker": "n",
+   "text": "[clear, informative] ก็พาผู้ใหญ่ล้มได้"
+  },
+  "17": {
+   "speaker": "n",
+   "text": "[slow, reassuring] แต่น้ำในซอยนิ่งสนิท"
+  },
+  "18": {
+   "speaker": "b",
+   "text": "[nervous but determined] แม่ หนูข้ามไปบ้านลุงสมนะ"
+  },
+  "19": {
+   "speaker": "n",
+   "text": "[calm, cold] คุณคิดมาดีแล้วทุกข้อ"
+  },
+  "20": {
+   "speaker": "u",
+   "text": "[shouting] ไฟบ้านหนูยังไม่ตัด!"
+  },
+  "21": {
+   "speaker": "u",
+   "text": "[shouting] อย่าลงน้ำ!"
+  },
+  "22": {
+   "speaker": "m",
+   "text": "[panicked] ปลั๊กพ่วงข้างตู้เย็น!"
+  },
+  "23": {
+   "speaker": "m",
+   "text": "[shouting] ลูกถอดหรือยัง!"
+  },
+  "24": {
+   "speaker": "n",
+   "text": "[whispers] คุณระวังครบทุกอย่าง"
+  },
+  "25": {
+   "speaker": "n",
+   "text": "[serious, low voice] ยกเว้นสิ่งเดียว"
+  },
+  "26": {
+   "speaker": "n",
+   "text": "[calm] ทั้งซอยเขาตัดไฟกันหมด"
+  },
+  "27": {
+   "speaker": "n",
+   "text": "[calm] เหลือบ้านคุณหลังเดียว"
+  },
+  "28": {
+   "speaker": "n",
+   "text": "[grave, slow] ไฟยังวิ่งอยู่ในน้ำ"
+  },
+  "29": {
+   "speaker": "n",
+   "text": "[serious] บ้านที่ยังสว่าง"
+  },
+  "30": {
+   "speaker": "n",
+   "text": "[serious] ไม่ได้แปลว่าปลอดภัย"
+  },
+  "31": {
+   "speaker": "n",
+   "text": "[informative] คนที่ตายช่วงน้ำท่วม"
+  },
+  "32": {
+   "speaker": "n",
+   "text": "[informative] เก้าสิบสี่เปอร์เซ็นต์จมน้ำ"
+  },
+  "33": {
+   "speaker": "n",
+   "text": "[informative] รองลงมาคือไฟดูด"
+  },
+  "34": {
+   "speaker": "n",
+   "text": "[firm, caring] ถอดปลั๊ก ยกปลั๊กพ่วงขึ้นสูง"
+  },
+  "35": {
+   "speaker": "n",
+   "text": "[firm, caring] ตัดไฟตอนพื้นแห้ง มือแห้ง"
+  },
+  "36": {
+   "speaker": "n",
+   "text": "[firm] น้ำถึงแล้ว อย่าลงน้ำ"
+  },
+  "37": {
+   "speaker": "n",
+   "text": "[slow, firm] อย่าลงไปสับเบรกเกอร์เอง"
+  },
+  "38": {
+   "speaker": "n",
+   "text": "[clear] อยู่ที่สูงแล้วโทร"
+  },
+  "39": {
+   "speaker": "n",
+   "text": "[clear, slow] หนึ่งหนึ่งสามศูนย์ หรือ หนึ่งหนึ่งสองเก้า"
+  },
+  "40": {
+   "speaker": "n",
+   "text": "[quietly, ominous] กดติดตามไว้ ก่อนถึงตาคุณ"
+  }
+ }
+}

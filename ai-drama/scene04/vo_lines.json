@@ -1,0 +1,157 @@
+{
+ "_note": "บทเสียงพากย์ ElevenLabs รายแถวซับ: speaker = n ผู้บรรยาย, b ใบเตย, m แม่, u ลุงสม, c ปลายสาย · คำใน [ ] คือคำสั่งอารมณ์ ไม่ถูกอ่านออกเสียง",
+ "lines": {
+  "01": {
+   "speaker": "n",
+   "text": "[calm, low voice, mysterious] ถ้าแม่พูดไม่ชัดตอนคุยโทรศัพท์"
+  },
+  "02": {
+   "speaker": "n",
+   "text": "[serious, slow] อย่าเพิ่ง วางสาย"
+  },
+  "03": {
+   "speaker": "n",
+   "text": "[quietly] จนกว่าจะรู้ว่ามันเริ่มกี่โมง"
+  },
+  "04": {
+   "speaker": "b",
+   "text": "[casual, distracted] ว่าไงแม่ กินข้าวหรือยัง"
+  },
+  "05": {
+   "speaker": "m",
+   "text": "[cheerful, laughing] กินแล้วลูก วันนี้ซุ่มซ่ามหน่อย"
+  },
+  "06": {
+   "speaker": "m",
+   "text": "[light chuckle] ตอนสี่โมงเย็น แก้วชาหลุดมือ"
+  },
+  "07": {
+   "speaker": "m",
+   "text": "[dismissive] แขนซ้ายมันชาๆ เดี๋ยวก็หาย"
+  },
+  "08": {
+   "speaker": "b",
+   "text": "[light laugh] โธ่แม่ ระวังเศษแก้วด้วยนะ"
+  },
+  "09": {
+   "speaker": "n",
+   "text": "[warmly] อย่างน้อยแม่ก็ยังโทรมา"
+  },
+  "10": {
+   "speaker": "n",
+   "text": "[calm] คุยกับคุณได้เหมือนทุกวัน"
+  },
+  "11": {
+   "speaker": "n",
+   "text": "[low voice] แล้วเสียงแม่ก็เริ่มช้าลง"
+  },
+  "12": {
+   "speaker": "m",
+   "text": "[slow, tired, slightly slurred] แม่... แค่เหนื่อย... นิดหน่อย"
+  },
+  "13": {
+   "speaker": "b",
+   "text": "[teasing, laughing] แม่ง่วงแล้วสิ เสียงยานเชียว"
+  },
+  "14": {
+   "speaker": "m",
+   "text": "[very slow, slurred, weak] พูด... ไม่ค่อย... ถนัด... ลูก"
+  },
+  "15": {
+   "speaker": "n",
+   "text": "[clear, informative] พูดไม่ชัด แขนชาครึ่งซีก"
+  },
+  "16": {
+   "speaker": "n",
+   "text": "[serious] สัญญาณโรคหลอดเลือดสมอง"
+  },
+  "17": {
+   "speaker": "b",
+   "text": "[serious, quickly, slightly out of breath] หนูขับไปหา สองชั่วโมงถึง"
+  },
+  "18": {
+   "speaker": "m",
+   "text": "[surprised, relieved] เอ๊ะ แม่พูดชัดแล้วนะลูก"
+  },
+  "19": {
+   "speaker": "m",
+   "text": "[relieved, reassuring] หายแล้ว ไม่ต้องมาหรอก"
+  },
+  "20": {
+   "speaker": "n",
+   "text": "[softly, relieved] คุณโล่งใจ นิ้วเลื่อนไปปุ่มวาง"
+  },
+  "21": {
+   "speaker": "m",
+   "text": "[casual] แม่ไปกวาดเศษแก้วก่อนนะ"
+  },
+  "22": {
+   "speaker": "m",
+   "text": "[offhand] ค้างมาตั้งแต่สี่โมง"
+  },
+  "23": {
+   "speaker": "n",
+   "text": "[whispers] คุณคิดว่านาฬิกาเพิ่งเริ่มเดิน"
+  },
+  "24": {
+   "speaker": "n",
+   "text": "[grave, low voice] มันเริ่มเดินตอนแก้วตก"
+  },
+  "25": {
+   "speaker": "n",
+   "text": "[calm, cold] ผ่านไปแล้วชั่วโมงครึ่ง"
+  },
+  "26": {
+   "speaker": "b",
+   "text": "[calm, firm, low voice] แม่ อย่าเพิ่งวางสายนะ"
+  },
+  "27": {
+   "speaker": "b",
+   "text": "[clear, urgent] แม่หนูพูดไม่ชัด แขนซ้ายชา"
+  },
+  "28": {
+   "speaker": "b",
+   "text": "[clear] เริ่มตั้งแต่สี่โมงเย็นค่ะ"
+  },
+  "29": {
+   "speaker": "n",
+   "text": "[firm, clear] มีอาการ โทร หนึ่ง หก หก เก้า ทันที"
+  },
+  "30": {
+   "speaker": "n",
+   "text": "[clear] ส่งโรงพยาบาลที่ใกล้ที่สุด"
+  },
+  "31": {
+   "speaker": "n",
+   "text": "[clear] ภายในสี่ชั่วโมงสามสิบนาที"
+  },
+  "32": {
+   "speaker": "n",
+   "text": "[slow, firm] นับตั้งแต่เริ่มมีอาการครั้งแรก"
+  },
+  "33": {
+   "speaker": "n",
+   "text": "[firm, caring] หายเองแล้ว ก็ต้องรีบหาหมอ"
+  },
+  "34": {
+   "speaker": "n",
+   "text": "[slow, firm] อย่ารอดูอาการ"
+  },
+  "35": {
+   "speaker": "n",
+   "text": "[informative] โรคนี้คร่าชีวิตในปีเดียว"
+  },
+  "36": {
+   "speaker": "n",
+   "text": "[clear] สามหมื่นเจ็ดพันเก้าร้อยสี่สิบเจ็ดคน"
+  },
+  "37": {
+   "speaker": "m",
+   "text": "[softly, relieved, warm] รถมาแล้วลูก"
+  },
+  "38": {
+   "speaker": "n",
+   "text": "[quietly, warmly] กดติดตาม แล้วโทรหาแม่บ้าง"
+  }
+ }
+}

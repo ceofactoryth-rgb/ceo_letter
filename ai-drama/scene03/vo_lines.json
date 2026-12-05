@@ -1,0 +1,161 @@
+{
+ "_note": "บทเสียงพากย์ ElevenLabs รายแถวซับ: speaker = n ผู้บรรยาย, b ใบเตย, m แม่, u ลุงสม, c ปลายสาย · คำใน [ ] คือคำสั่งอารมณ์ ไม่ถูกอ่านออกเสียง",
+ "lines": {
+  "01": {
+   "speaker": "n",
+   "text": "[calm, low voice, mysterious] ถ้ามีสายแจ้งพัสดุผิดกฎหมาย"
+  },
+  "02": {
+   "speaker": "n",
+   "text": "[serious, slow] อย่ารีบพิสูจน์ ว่าคุณบริสุทธิ์"
+  },
+  "03": {
+   "speaker": "n",
+   "text": "[quietly] เพราะนั่น คือสิ่งที่เขารอ"
+  },
+  "04": {
+   "speaker": "n",
+   "text": "[calm, warmly] สิบนาทีก่อน คุณยังกินข้าวอยู่"
+  },
+  "05": {
+   "speaker": "m",
+   "text": "[teasing, cheerful] ยังสั่งของออนไลน์ทุกวันไหม"
+  },
+  "06": {
+   "speaker": "b",
+   "text": "[laughing a little, chewing] ช่วงนี้หนูไม่ได้สั่งของเลยนะแม่"
+  },
+  "07": {
+   "speaker": "b",
+   "text": "[quickly, casual] แป๊บนะแม่ มีสายเข้า"
+  },
+  "08": {
+   "speaker": "c",
+   "text": "[flat, official, reading] พัสดุในชื่อคุณ มีของผิดกฎหมาย"
+  },
+  "09": {
+   "speaker": "n",
+   "text": "[calm, slow] เขาเรียกชื่อ นามสกุลคุณ"
+  },
+  "10": {
+   "speaker": "n",
+   "text": "[impressed] ถูกหมด ไม่ผิดสักตัว"
+  },
+  "11": {
+   "speaker": "b",
+   "text": "[nervous, polite, shaky voice] แต่หนูไม่ได้ส่งอะไรเลยนะคะ"
+  },
+  "12": {
+   "speaker": "c",
+   "text": "[flat, official] ต้องตรวจสอบบัญชีคุณ"
+  },
+  "13": {
+   "speaker": "n",
+   "text": "[calm] แล้วเขาขอวิดีโอคอล"
+  },
+  "14": {
+   "speaker": "n",
+   "text": "[warmly, reassuring] อย่างน้อยเขารู้ชื่อคุณถูกทุกตัว"
+  },
+  "15": {
+   "speaker": "n",
+   "text": "[confident] ฟังดูเป็นเจ้าหน้าที่จริง"
+  },
+  "16": {
+   "speaker": "n",
+   "text": "[clear, informative] แปดเดือนแรกของปีหกเก้า"
+  },
+  "17": {
+   "speaker": "n",
+   "text": "[clear, informative] คดีออนไลน์เสียหายรวม"
+  },
+  "18": {
+   "speaker": "n",
+   "text": "[clear, slow] แปดพันห้าร้อยเก้าสิบห้าล้านบาท"
+  },
+  "19": {
+   "speaker": "c",
+   "text": "[flat, short] โอนมาก่อน เดี๋ยวคืนให้"
+  },
+  "20": {
+   "speaker": "n",
+   "text": "[softly] คุณไม่ได้ทำอะไรผิด"
+  },
+  "21": {
+   "speaker": "n",
+   "text": "[slow, low voice] คุณเลยอยากพิสูจน์"
+  },
+  "22": {
+   "speaker": "b",
+   "text": "[hurried, quietly] แม่ หนูขอวางก่อนนะ"
+  },
+  "23": {
+   "speaker": "b",
+   "text": "[quickly, reporting] ตำรวจให้โอนเงินไปตรวจสอบ"
+  },
+  "24": {
+   "speaker": "m",
+   "text": "[alarmed, urgent] เดี๋ยวลูก! อย่าโอนนะ!"
+  },
+  "25": {
+   "speaker": "m",
+   "text": "[shocked, high pitch] ตำรวจที่ไหนให้โอนเงิน!"
+  },
+  "26": {
+   "speaker": "n",
+   "text": "[whispers] คุณชั่งใจมาแล้วทุกอย่าง"
+  },
+  "27": {
+   "speaker": "n",
+   "text": "[serious, low voice] ยกเว้นเรื่องเดียว"
+  },
+  "28": {
+   "speaker": "n",
+   "text": "[cold] เขารู้ชื่อคุณถูกทุกตัว"
+  },
+  "29": {
+   "speaker": "n",
+   "text": "[grave, slow] ไม่ได้แปลว่า เป็นเจ้าหน้าที่"
+  },
+  "30": {
+   "speaker": "n",
+   "text": "[serious, informative] ตำรวจไม่ต้องให้คุณโอนเงิน"
+  },
+  "31": {
+   "speaker": "n",
+   "text": "[clear] เจ้าหน้าที่จริง อายัดเองได้"
+  },
+  "32": {
+   "speaker": "n",
+   "text": "[clear] ใครวิดีโอคอลมาให้โอน"
+  },
+  "33": {
+   "speaker": "n",
+   "text": "[firm] คือมิจฉาชีพแน่นอน"
+  },
+  "34": {
+   "speaker": "n",
+   "text": "[firm] วางสาย อย่าโอน"
+  },
+  "35": {
+   "speaker": "n",
+   "text": "[slow, softer] แม้เขาจะรู้ชื่อคุณถูกทุกตัว"
+  },
+  "36": {
+   "speaker": "n",
+   "text": "[gently] ถ้าเผลอโอนไปแล้ว"
+  },
+  "37": {
+   "speaker": "n",
+   "text": "[clear] โทร หนึ่ง สี่ สี่ หนึ่ง ทันที"
+  },
+  "38": {
+   "speaker": "u",
+   "text": "[sighs, honest] เมื่อวานลุงก็เกือบโอนไปแล้ว"
+  },
+  "39": {
+   "speaker": "n",
+   "text": "[quietly, ominous] ติดตามไว้ สายต่อไปอาจเป็นคุณ"
+  }
+ }
+}
