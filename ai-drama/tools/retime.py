@@ -13,6 +13,12 @@ Shot headings "#### S13 · 40.4–45.9 ·" in 04_shotlist_prompts.md next to sce
 import json, os, re, sys
 
 
+def fmt(v):
+    """45.0 -> "45.0", 41.85 -> "41.85" (keep at least one decimal, like the headings)."""
+    t = f"{v:.2f}".rstrip("0")
+    return t + "0" if t.endswith(".") else t
+
+
 def main():
     path = sys.argv[1]
     ins = [(float(a), float(b)) for a, b in (x.split(":") for x in sys.argv[2:])]
@@ -38,7 +44,7 @@ def main():
     if os.path.exists(md):
         txt = open(md, encoding="utf-8").read()
         txt = re.sub(r"^(#### S\w+ · )([\d.]+)–([\d.]+)",
-                     lambda m: f"{m.group(1)}{f(float(m.group(2))):g}–{f(float(m.group(3))):g}", txt, flags=re.M)
+                     lambda m: f"{m.group(1)}{fmt(f(float(m.group(2))))}–{fmt(f(float(m.group(3))))}", txt, flags=re.M)
         open(md, "w", encoding="utf-8").write(txt)
     print(f"total {s['shots'][-1]['end']} s, +{sum(d for _, d in ins):.2f} s")
 

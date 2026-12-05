@@ -248,7 +248,7 @@ Negative เพิ่ม: `text on screen, walking, torch beam, light beam` · �
 
 ### ช่วง 7 — ปิดท้าย
 
-#### S20b · 69.2–71.0 · 🖼 (นิ่ง ตัวเรนเดอร์จางดำให้)
+#### S20b · 69.2–71.3 · 🖼 (นิ่ง ตัวเรนเดอร์จางดำให้)
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `../scene01/refs/uncle_som_sheet.png`, Image 3 = `shots/S19.png`
 ```
 STYLE. Image 1: BAITOEY. Image 2: UNCLE SOM. Image 3: the same soi. ALLEY. SOM-02. Medium-wide from behind and to one side: BAITOEY, yellow phone at her ear (screen hidden), and UNCLE SOM stand under the street lamp, backs half-turned to camera, looking at her dark house with door and window wide open. Quiet, the danger over. Heads at about 28–32% from the top. KEEP SAFE FRAME NO-TEXT

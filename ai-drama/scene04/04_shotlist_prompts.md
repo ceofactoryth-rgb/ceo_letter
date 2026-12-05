@@ -80,7 +80,7 @@ STYLE. A prop reference sheet on a plain warm cream background (#F3E6C9), four o
 
 ### ช่วง 1 — ฮุก
 
-#### S01 · 0–2.2 · 🖼 (ดันกล้องเข้าช้าๆ หาจอ)
+#### S01 · 0.0–2.2 · 🖼 (ดันกล้องเข้าช้าๆ หาจอ)
 Image 1 = `refs/living_evening.png`, Image 2 = `refs/props_sheet.png`
 ```
 STYLE. Image 1 is the living room, Image 2 shows the props. A straight top-down view onto the low wooden coffee table from Image 1. BAITOEY's phone with the yellow case lies face-up in the upper half of the frame, its screen centred at about 50% from the left and 27% from the top, the phone about one third of the frame wide; the screen is lit. Beside it the dark grey phone with no case lies face-down, and the edge of the laptop enters from the bottom. A warm amber stripe of window light (#E7A35A) across one corner of the table. No people, no hands. SCREEN FRAME NO-TEXT
@@ -96,14 +96,14 @@ STYLE. Image 1 is MOM, Image 2 is her kitchen. A medium-wide shot at eye level, 
 
 ### ช่วง 2 — ปูเรื่อง
 
-#### S03 · 5.9–10 · 🖼 (กล้องนิ่ง) style anchor ฝั่งห้อง
+#### S03 · 5.9–10.0 · 🖼 (กล้องนิ่ง) style anchor ฝั่งห้อง
 Image 1 = `../scene01/refs/baitoey_sheet.png`, Image 2 = `refs/living_evening.png`, Image 3 = `refs/props_sheet.png`
 ```
 STYLE. Image 1 is BAITOEY, Image 2 is the living room, Image 3 shows the props. A medium-wide shot from a corner of the room, slightly diagonal: BAITOEY sits cross-legged on the teal sofa, the yellow phone at her left ear, typing on the laptop on her lap with her right hand. Her head is at about 42% from the left and 27% from the top. On the coffee table in front of her lies the dark grey phone. In the background by the front door, the car key hangs on its wall hook, small and not emphasised. Lights on, dry floor, warm window light. KEEP SCREEN FRAME NO-TEXT
 ```
 ตัวเรนเดอร์: ป้าย "ใบเตย" ที่ (0.42, 0.18)
 
-#### S04 · 10–14.45 · 🖼 (ดันกล้องเข้าช้าๆ) ช็อตเบาะแส ใช้ซ้ำใน S13 และ S17
+#### S04 · 10.0–14.45 · 🖼 (ดันกล้องเข้าช้าๆ) ช็อตเบาะแส ใช้ซ้ำใน S13 และ S17
 Image 1 = `refs/kitchen_evening.png`, Image 2 = `../scene01/refs/mom_sheet.png`, Image 3 = `shots/S02.png`
 
 ต้องอ่านรู้เรื่องได้เอง และเว้น **1/3 บนให้มืดและว่าง** สำหรับนาฬิกาใหญ่ของ S13 (กล่องราว x 0.27–0.73, y 0.19–0.31)
