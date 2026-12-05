@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 540
+PlayResY: 960
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TH,Kanit,51,&H00FFFFFF,&H00FFFFFF,&H70140C0A,&H60000000,-1,0,0,0,100,100,0,0,1,2.2,3,5,40,40,40,1
+Style: EN,Kanit Medium,24,&H00FFFFFF,&H00FFFFFF,&H60140C0A,&H60000000,0,0,0,0,100,100,0,0,1,1.6,2,5,40,40,40,1
+Style: BOX,Kanit,51,&H004545D6,&H004545D6,&H004545D6,&H90000000,0,0,0,0,100,100,0,0,1,0,4,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:01.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ถ้าถึงบ้านแล้วได้กลิ่นแก๊ส
+Dialogue: 2,0:00:00.00,0:00:01.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}If you get home and smell gas
+Dialogue: 1,0:00:01.90,0:00:03.60,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(151,564)\p1}m 14 0 l 224 0 b 231.7322 0 238 6.267799999999999 238 14 l 238 59 b 238 66.7322 231.7322 73 224 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:01.90,0:00:03.60,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}อย่าเพิ่งเปิดไฟ
+Dialogue: 2,0:00:01.90,0:00:03.60,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}Don't turn on the light
+Dialogue: 2,0:00:03.60,0:00:05.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ต่อให้บ้านมืดแค่ไหน
+Dialogue: 2,0:00:03.60,0:00:05.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}no matter how dark it is
+Dialogue: 2,0:00:05.30,0:00:07.00,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เช้านี้ ก่อนออกจากบ้าน
+Dialogue: 2,0:00:05.30,0:00:07.00,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}This morning, before you left
+Dialogue: 2,0:00:07.00,0:00:08.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ปิดไฟแล้ว ปิดพัดลมแล้ว
+Dialogue: 2,0:00:07.00,0:00:08.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Lights, off. Fan, off
+Dialogue: 2,0:00:08.80,0:00:10.50,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คุณปิดครบทุกสวิตช์
+Dialogue: 2,0:00:08.80,0:00:10.50,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}You turned off every switch
+Dialogue: 2,0:00:10.50,0:00:12.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เรียบร้อย เหมือนทุกเช้า
+Dialogue: 2,0:00:10.50,0:00:12.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}All in order, like every morning
+Dialogue: 2,0:00:12.20,0:00:14.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}ปิดบ้านดีแล้วใช่ไหมลูก
+Dialogue: 2,0:00:12.20,0:00:14.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Locked up properly, dear?
+Dialogue: 2,0:00:14.20,0:00:15.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ครบแล้วแม่ ไม่ต้องห่วง
+Dialogue: 2,0:00:14.20,0:00:15.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}All done, Mom. Don't worry
+Dialogue: 2,0:00:15.90,0:00:17.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แล้วคุณก็ล็อกบ้านไปทั้งวัน
+Dialogue: 2,0:00:15.90,0:00:17.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Then you lock up for the whole day
+Dialogue: 2,0:00:17.80,0:00:19.50,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}สองทุ่ม คุณกลับถึงบ้าน
+Dialogue: 2,0:00:17.80,0:00:19.50,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}8 p.m. You're home
+Dialogue: 2,0:00:19.50,0:00:21.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เปิดประตู กลิ่นฉุนตีจมูก
+Dialogue: 2,0:00:19.50,0:00:21.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}You open the door. A sharp smell hits
+Dialogue: 2,0:00:21.40,0:00:23.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เหม็นอะไรเนี่ย ท่อตันเหรอ
+Dialogue: 2,0:00:21.40,0:00:23.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}What's that smell? Blocked drain?
+Dialogue: 2,0:00:23.20,0:00:25.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}มืดสนิท เพราะคุณปิดไฟครบ
+Dialogue: 2,0:00:23.20,0:00:25.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Pitch dark. You left every light off
+Dialogue: 2,0:00:25.10,0:00:26.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}โทรศัพท์สั่น แม่โทรมา
+Dialogue: 2,0:00:25.10,0:00:26.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Your phone buzzes. It's Mom
+Dialogue: 2,0:00:26.90,0:00:28.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แป๊บนะแม่ ขอเปิดไฟก่อน
+Dialogue: 2,0:00:26.90,0:00:28.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}One sec, Mom. Lights first
+Dialogue: 2,0:00:28.70,0:00:30.50,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คุณคิดว่าปัญหาคือความมืด
+Dialogue: 2,0:00:28.70,0:00:30.50,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}You think the problem is the dark
+Dialogue: 2,0:00:30.50,0:00:32.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แค่เปิดไฟ ทุกอย่างก็จบ
+Dialogue: 2,0:00:30.50,0:00:32.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}One flick of the switch and it's all over
+Dialogue: 2,0:00:32.30,0:00:34.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ข้างนอก มีคนได้กลิ่นเหมือนกัน
+Dialogue: 2,0:00:32.30,0:00:34.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Outside, someone else smells it too
+Dialogue: 2,0:00:35.20,0:00:36.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}ใบเตย! อย่าเปิดไฟ!
+Dialogue: 2,0:00:35.20,0:00:36.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Baitoey! Don't touch the light!
+Dialogue: 2,0:00:36.80,0:00:38.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}แก๊สรั่ว! อย่าแตะสวิตช์!
+Dialogue: 2,0:00:36.80,0:00:38.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Gas leak! Leave that switch!
+Dialogue: 2,0:00:39.20,0:00:40.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เช้านี้คุณเช็กครบทุกอย่าง
+Dialogue: 2,0:00:39.20,0:00:40.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}This morning you checked everything
+Dialogue: 1,0:00:40.90,0:00:42.60,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(136,564)\p1}m 14 0 l 254 0 b 261.7322 0 268 6.267799999999999 268 14 l 268 59 b 268 66.7322 261.7322 73 254 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:40.90,0:00:42.60,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}ยกเว้นเรื่องเดียว
+Dialogue: 2,0:00:40.90,0:00:42.60,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}except one thing
+Dialogue: 2,0:00:42.60,0:00:44.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ลูกบิดเตา ปิดไม่สนิท
+Dialogue: 2,0:00:42.60,0:00:44.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}The stove knob wasn't fully closed
+Dialogue: 2,0:00:44.40,0:00:46.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แก๊สรั่วอยู่ในบ้านทั้งวัน
+Dialogue: 2,0:00:44.40,0:00:46.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Gas has been leaking in here all day
+Dialogue: 2,0:00:46.20,0:00:47.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}สวิตช์ที่คุณปิดเมื่อเช้า
+Dialogue: 2,0:00:46.20,0:00:47.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}The switches you turned off this morning
+Dialogue: 1,0:00:47.90,0:00:49.70,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(125,564)\p1}m 14 0 l 276 0 b 283.7322 0 290 6.267799999999999 290 14 l 290 59 b 290 66.7322 283.7322 73 276 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:47.90,0:00:49.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}คืนนี้ห้ามแตะสักตัว
+Dialogue: 2,0:00:47.90,0:00:49.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}Tonight, don't touch a single one
+Dialogue: 2,0:00:50.10,0:00:51.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แก๊สรั่ว ห้ามเปิด ห้ามปิด
+Dialogue: 2,0:00:50.10,0:00:51.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Gas leak: don't switch on, don't switch off
+Dialogue: 2,0:00:51.90,0:00:53.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}สวิตช์อาจเกิดประกายไฟ
+Dialogue: 2,0:00:51.90,0:00:53.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}A switch can throw a spark
+Dialogue: 2,0:00:53.70,0:00:55.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}ปิดวาล์วหัวถัง ปิดเตาก่อน
+Dialogue: 2,0:00:53.70,0:00:55.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Shut the cylinder valve and the stove first
+Dialogue: 2,0:00:55.70,0:00:57.50,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}เปิดประตูหน้าต่างให้หมด
+Dialogue: 2,0:00:55.70,0:00:57.50,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Open every door and window
+Dialogue: 1,0:00:57.50,0:00:59.30,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(119,564)\p1}m 14 0 l 289 0 b 296.7322 0 303 6.267799999999999 303 14 l 303 59 b 303 66.7322 296.7322 73 289 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:57.50,0:00:59.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}ห้ามใช้พัดลมไล่แก๊ส
+Dialogue: 2,0:00:57.50,0:00:59.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}Never use a fan to clear the gas
+Dialogue: 2,0:00:59.30,0:01:01.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แก๊สหุงต้มหนักกว่าอากาศ
+Dialogue: 2,0:00:59.30,0:01:01.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Cooking gas is heavier than air
+Dialogue: 2,0:01:01.10,0:01:02.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ลอยต่ำ สะสมตามพื้น
+Dialogue: 2,0:01:01.10,0:01:02.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}It sinks and collects along the floor
+Dialogue: 2,0:01:02.80,0:01:04.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ออกมาข้างนอกก่อน
+Dialogue: 2,0:01:02.80,0:01:04.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Get outside first
+Dialogue: 2,0:01:04.40,0:01:06.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แล้วค่อยใช้โทรศัพท์
+Dialogue: 2,0:01:04.40,0:01:06.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Only then use your phone
+Dialogue: 2,0:01:06.10,0:01:07.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}กลิ่นไม่หาย หรือมีไฟลุก
+Dialogue: 2,0:01:06.10,0:01:07.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}If the smell stays, or there's fire
+Dialogue: 2,0:01:07.70,0:01:09.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}โทร 199
+Dialogue: 2,0:01:07.70,0:01:09.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}call 199
+Dialogue: 2,0:01:09.20,0:01:10.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}กดติดตาม กลับบ้านให้ปลอดภัย
+Dialogue: 2,0:01:09.20,0:01:10.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Follow, and get home safe

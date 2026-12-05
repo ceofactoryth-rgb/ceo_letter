@@ -1,0 +1,655 @@
+{
+ "title": "ถ้ากลับถึงบ้านตอนสองทุ่ม แล้วได้กลิ่นแก๊ส",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "output": "scene02.mp4",
+ "audio": {
+  "vo": null,
+  "vo_dir": "vo",
+  "music": "audio/music.wav",
+  "sfx": "audio/ambience.wav",
+  "silence": [
+   [
+    38.4,
+    39.2
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "start": 0.0,
+   "end": 5.3,
+   "scene": "alley",
+   "move": "push_in",
+   "label": "ประตูหน้าบ้านแง้ม ข้างในดำสนิท ไฟถนนส้มทาบธรณี หมอกเหลืองเขียวจางเรี่ยพื้น ดันเข้าหาช่องมืด"
+  },
+  {
+   "id": "S02",
+   "start": 5.3,
+   "end": 8.8,
+   "scene": "living",
+   "move": "static",
+   "label": "ย้อนเช้า แดดครีม ใบเตยสะพายถุงผ้าข้างประตู มือเพิ่งละจากฝาสวิตช์ หลอดไฟดับ",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "ใบเตย",
+     "at": [
+      0.38,
+      0.2
+     ]
+    }
+   ],
+   "caption_shade": true
+  },
+  {
+   "id": "S03",
+   "start": 8.8,
+   "end": 12.2,
+   "scene": "kitchen_bt",
+   "move": "push_in_slow",
+   "label": "ช็อตเบาะแส: พัดลมฉากหน้ากำลังหยุดหมุน ฉากหลังเบลอ ลูกบิดเตาเอียง ถังแก๊ส สายยางเก่า",
+   "caption_shade": true
+  },
+  {
+   "id": "S04",
+   "start": 12.2,
+   "end": 14.2,
+   "scene": "kitchen",
+   "move": "push_in_slow",
+   "label": "ครัวแม่แสงส้มอุ่น แม่ยืนข้างโต๊ะ แนบโทรศัพท์ที่หู",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "แม่",
+     "at": [
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "caption_shade": true
+  },
+  {
+   "id": "S05",
+   "start": 14.2,
+   "end": 17.8,
+   "scene": "alley",
+   "move": "push_in_slow",
+   "label": "เช้า ซอยแห้ง ใบเตยหันหลังไขกุญแจล็อกประตู หนีบโทรศัพท์ที่ไหล่ หน้าต่างปิดทุกบาน",
+   "caption_shade": true
+  },
+  {
+   "id": "S06",
+   "start": 17.8,
+   "end": 21.4,
+   "scene": "alley",
+   "move": "push_in_slow",
+   "label": "สองทุ่ม ซอยแห้ง ไฟถนนส้ม ใบเตยหันหลังผลักประตูเปิด มือปิดจมูก หมอกจางล้นธรณี",
+   "transition": "fade_black"
+  },
+  {
+   "id": "S07",
+   "start": 21.4,
+   "end": 25.1,
+   "scene": "living",
+   "move": "static",
+   "label": "จากในบ้านมองออกประตู ใบเตยเป็นเงาดำในกรอบประตู ลิ่มแสงส้มบนพื้น หมอกระดับข้อเท้า"
+  },
+  {
+   "id": "S08",
+   "start": 25.1,
+   "end": 28.7,
+   "scene": "living",
+   "move": "pan_right",
+   "label": "โคลสอัพถุงผ้า จอโทรศัพท์เรืองเป็นจังหวะ มือผ่านไปไม่หยิบ ยื่นไปทางผนัง",
+   "overlays": [
+    {
+     "type": "wash",
+     "colors": [
+      [
+       205,
+       225,
+       255
+      ]
+     ],
+     "period": 1.0,
+     "alpha": 0.35,
+     "box": [
+      0.15,
+      0.24,
+      0.62,
+      0.5
+     ],
+     "feather": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "start": 28.7,
+   "end": 32.3,
+   "scene": "living",
+   "move": "pan_right",
+   "label": "โคลสอัพมือไล้ผนังมืดเข้าหาฝาสวิตช์ หยุดห่างราวหนึ่งฝ่ามือ",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S10",
+   "start": 32.3,
+   "end": 35.2,
+   "scene": "alley",
+   "move": "static",
+   "label": "ลุงสมหิ้วถุงชะงักกลางซอย ได้กลิ่น หันมองประตู ที่ 34.2 ทิ้งบุหรี่เหยียบดับ",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "ลุงสม",
+     "at": [
+      0.4,
+      0.23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "start": 35.2,
+   "end": 38.4,
+   "scene": "alley",
+   "move": "shake",
+   "label": "ลุงสมยืนนอกวงกบประตู ยกฝ่ามือห้าม ตะโกนเข้าบ้าน ไฟฉายดับห้อยที่เอว"
+  },
+  {
+   "id": "S12a",
+   "start": 38.4,
+   "end": 39.2,
+   "scene": "living",
+   "move": "static",
+   "label": "ปลายนิ้วค้างห่างฝาสวิตช์ราว 1 ซม. ภาพนิ่ง เงียบสนิท"
+  },
+  {
+   "id": "S12b",
+   "start": 39.2,
+   "end": 42.6,
+   "scene": "living",
+   "move": "push_in_slow",
+   "label": "แฟลชขาว แล้วนิ้วเดิมยังค้าง ไม่มีอะไรเกิดขึ้น ขอบแดงเลือดหมู",
+   "transition": "flash_white",
+   "image_from": "S12a",
+   "overlays": [
+    {
+     "type": "edge",
+     "color": "maroon",
+     "strength": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "start": 42.6,
+   "end": 46.2,
+   "scene": "kitchen_bt",
+   "move": "push_in",
+   "label": "เฟรมเดียวกับ S03 ตอนกลางคืน สลับโฟกัสไปลูกบิดเตาที่เอียง หมอกหนาที่ฐานถัง"
+  },
+  {
+   "id": "S14",
+   "start": 46.2,
+   "end": 50.1,
+   "scene": "living",
+   "move": "pull_out",
+   "label": "มือถอยห่างฝาสวิตช์แล้วกำเข้าหาตัว ค้างภาพฝาสวิตช์ที่ไม่มีใครแตะ",
+   "freeze_at": 49.7
+  },
+  {
+   "id": "S15",
+   "start": 50.1,
+   "end": 53.7,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 1",
+   "bg": "S14",
+   "card": {
+    "tag": "ข้อมูลจริง",
+    "big": "ห้าม\nเปิด-ปิด",
+    "body": "อุปกรณ์ไฟฟ้าทุกชนิด ตอนแก๊สรั่ว รวมถึงพัดลม\nห้ามสูบบุหรี่ ห้ามจุดไม้ขีด",
+    "source": "ที่มา: ปภ. ผ่าน Thai PBS (30 ส.ค. 2565)"
+   }
+  },
+  {
+   "id": "S16",
+   "start": 53.7,
+   "end": 55.7,
+   "scene": "kitchen_bt",
+   "move": "static",
+   "label": "โคลสอัพมุมสูง มือหมุนปิดวาล์วหัวถังในความมืด ลูกบิดเตาตรงแนวแล้ว",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S17",
+   "start": 55.7,
+   "end": 59.3,
+   "scene": "living",
+   "move": "tilt_down_push",
+   "label": "มุมกว้าง ใบเตยหันหลังผลักหน้าต่างเปิด ลุงสมเงาเล็กนอกประตู พัดลมดับฉากหน้าซ้าย",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S18",
+   "start": 59.3,
+   "end": 62.8,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 2",
+   "bg": "S07",
+   "card": {
+    "tag": "ข้อมูลจริง",
+    "title": "แก๊สหุงต้ม",
+    "big": "หนักกว่า\nอากาศ",
+    "body": "จึงลอยต่ำ สะสมตามพื้นและที่ต่ำ",
+    "source": "ที่มา: HSE สหราชอาณาจักร (ข้อมูล LPG)"
+   }
+  },
+  {
+   "id": "S19",
+   "start": 62.8,
+   "end": 66.1,
+   "scene": "alley",
+   "move": "pull_out",
+   "label": "ใบเตยยืนในซอยข้างลุงสมใต้ไฟถนน ล้วงโทรศัพท์จากถุงผ้าแนบหูเป็นครั้งแรก"
+  },
+  {
+   "id": "S20a",
+   "start": 66.1,
+   "end": 69.2,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 3",
+   "bg": "S20b",
+   "card": {
+    "tag": "เบอร์ที่ควรรู้",
+    "rows": [
+     {
+      "big": "199",
+      "text": "ไฟไหม้",
+      "hl_at": 1.6
+     },
+     {
+      "big": "1669",
+      "text": "เจ็บป่วยฉุกเฉิน"
+     },
+     {
+      "big": "191",
+      "text": "เหตุด่วนเหตุร้าย"
+     }
+    ],
+    "source": "ที่มา: เดลินิวส์ (รวมเบอร์ฉุกเฉิน)"
+   }
+  },
+  {
+   "id": "S20b",
+   "start": 69.2,
+   "end": 71.0,
+   "scene": "alley",
+   "move": "static",
+   "label": "สองคนยืนใต้ไฟถนน หันหลังเฉียง มองบ้านมืดที่เปิดประตูหน้าต่าง แล้วจางดำ",
+   "fade_out": 0.4
+  }
+ ],
+ "captions": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 1.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ถ้าถึงบ้านแล้วได้กลิ่นแก๊ส",
+   "en": "If you get home and smell gas"
+  },
+  {
+   "n": 2,
+   "start": 1.9,
+   "end": 3.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "อย่าเพิ่งเปิดไฟ",
+   "en": "Don't turn on the light"
+  },
+  {
+   "n": 3,
+   "start": 3.6,
+   "end": 5.3,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ต่อให้บ้านมืดแค่ไหน",
+   "en": "no matter how dark it is"
+  },
+  {
+   "n": 4,
+   "start": 5.3,
+   "end": 7.0,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เช้านี้ ก่อนออกจากบ้าน",
+   "en": "This morning, before you left"
+  },
+  {
+   "n": 5,
+   "start": 7.0,
+   "end": 8.8,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "ปิดไฟแล้ว ปิดพัดลมแล้ว",
+   "en": "Lights, off. Fan, off"
+  },
+  {
+   "n": 6,
+   "start": 8.8,
+   "end": 10.5,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณปิดครบทุกสวิตช์",
+   "en": "You turned off every switch"
+  },
+  {
+   "n": 7,
+   "start": 10.5,
+   "end": 12.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เรียบร้อย เหมือนทุกเช้า",
+   "en": "All in order, like every morning"
+  },
+  {
+   "n": 8,
+   "start": 12.2,
+   "end": 14.2,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "ปิดบ้านดีแล้วใช่ไหมลูก",
+   "en": "Locked up properly, dear?"
+  },
+  {
+   "n": 9,
+   "start": 14.2,
+   "end": 15.9,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "ครบแล้วแม่ ไม่ต้องห่วง",
+   "en": "All done, Mom. Don't worry"
+  },
+  {
+   "n": 10,
+   "start": 15.9,
+   "end": 17.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แล้วคุณก็ล็อกบ้านไปทั้งวัน",
+   "en": "Then you lock up for the whole day"
+  },
+  {
+   "n": 11,
+   "start": 17.8,
+   "end": 19.5,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "สองทุ่ม คุณกลับถึงบ้าน",
+   "en": "8 p.m. You're home"
+  },
+  {
+   "n": 12,
+   "start": 19.5,
+   "end": 21.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เปิดประตู กลิ่นฉุนตีจมูก",
+   "en": "You open the door. A sharp smell hits"
+  },
+  {
+   "n": 13,
+   "start": 21.4,
+   "end": 23.2,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "เหม็นอะไรเนี่ย ท่อตันเหรอ",
+   "en": "What's that smell? Blocked drain?"
+  },
+  {
+   "n": 14,
+   "start": 23.2,
+   "end": 25.1,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "มืดสนิท เพราะคุณปิดไฟครบ",
+   "en": "Pitch dark. You left every light off"
+  },
+  {
+   "n": 15,
+   "start": 25.1,
+   "end": 26.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "โทรศัพท์สั่น แม่โทรมา",
+   "en": "Your phone buzzes. It's Mom"
+  },
+  {
+   "n": 16,
+   "start": 26.9,
+   "end": 28.7,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แป๊บนะแม่ ขอเปิดไฟก่อน",
+   "en": "One sec, Mom. Lights first"
+  },
+  {
+   "n": 17,
+   "start": 28.7,
+   "end": 30.5,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณคิดว่าปัญหาคือความมืด",
+   "en": "You think the problem is the dark"
+  },
+  {
+   "n": 18,
+   "start": 30.5,
+   "end": 32.3,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แค่เปิดไฟ ทุกอย่างก็จบ",
+   "en": "One flick of the switch and it's all over"
+  },
+  {
+   "n": 19,
+   "start": 32.3,
+   "end": 34.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ข้างนอก มีคนได้กลิ่นเหมือนกัน",
+   "en": "Outside, someone else smells it too"
+  },
+  {
+   "n": 20,
+   "start": 35.2,
+   "end": 36.8,
+   "speaker": "ลุงสม",
+   "color": "yellow",
+   "th": "ใบเตย! อย่าเปิดไฟ!",
+   "en": "Baitoey! Don't touch the light!"
+  },
+  {
+   "n": 21,
+   "start": 36.8,
+   "end": 38.4,
+   "speaker": "ลุงสม",
+   "color": "yellow",
+   "th": "แก๊สรั่ว! อย่าแตะสวิตช์!",
+   "en": "Gas leak! Leave that switch!"
+  },
+  {
+   "n": 22,
+   "start": 39.2,
+   "end": 40.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เช้านี้คุณเช็กครบทุกอย่าง",
+   "en": "This morning you checked everything"
+  },
+  {
+   "n": 23,
+   "start": 40.9,
+   "end": 42.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "ยกเว้นเรื่องเดียว",
+   "en": "except one thing"
+  },
+  {
+   "n": 24,
+   "start": 42.6,
+   "end": 44.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ลูกบิดเตา ปิดไม่สนิท",
+   "en": "The stove knob wasn't fully closed"
+  },
+  {
+   "n": 25,
+   "start": 44.4,
+   "end": 46.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แก๊สรั่วอยู่ในบ้านทั้งวัน",
+   "en": "Gas has been leaking in here all day"
+  },
+  {
+   "n": 26,
+   "start": 46.2,
+   "end": 47.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "สวิตช์ที่คุณปิดเมื่อเช้า",
+   "en": "The switches you turned off this morning"
+  },
+  {
+   "n": 27,
+   "start": 47.9,
+   "end": 49.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "คืนนี้ห้ามแตะสักตัว",
+   "en": "Tonight, don't touch a single one"
+  },
+  {
+   "n": 28,
+   "start": 50.1,
+   "end": 51.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แก๊สรั่ว ห้ามเปิด ห้ามปิด",
+   "en": "Gas leak: don't switch on, don't switch off"
+  },
+  {
+   "n": 29,
+   "start": 51.9,
+   "end": 53.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "สวิตช์อาจเกิดประกายไฟ",
+   "en": "A switch can throw a spark"
+  },
+  {
+   "n": 30,
+   "start": 53.7,
+   "end": 55.7,
+   "speaker": "ลุงสม",
+   "color": "yellow",
+   "th": "ปิดวาล์วหัวถัง ปิดเตาก่อน",
+   "en": "Shut the cylinder valve and the stove first"
+  },
+  {
+   "n": 31,
+   "start": 55.7,
+   "end": 57.5,
+   "speaker": "ลุงสม",
+   "color": "yellow",
+   "th": "เปิดประตูหน้าต่างให้หมด",
+   "en": "Open every door and window"
+  },
+  {
+   "n": 32,
+   "start": 57.5,
+   "end": 59.3,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "ห้ามใช้พัดลมไล่แก๊ส",
+   "en": "Never use a fan to clear the gas"
+  },
+  {
+   "n": 33,
+   "start": 59.3,
+   "end": 61.1,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แก๊สหุงต้มหนักกว่าอากาศ",
+   "en": "Cooking gas is heavier than air"
+  },
+  {
+   "n": 34,
+   "start": 61.1,
+   "end": 62.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ลอยต่ำ สะสมตามพื้น",
+   "en": "It sinks and collects along the floor"
+  },
+  {
+   "n": 35,
+   "start": 62.8,
+   "end": 64.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ออกมาข้างนอกก่อน",
+   "en": "Get outside first"
+  },
+  {
+   "n": 36,
+   "start": 64.4,
+   "end": 66.1,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แล้วค่อยใช้โทรศัพท์",
+   "en": "Only then use your phone"
+  },
+  {
+   "n": 37,
+   "start": 66.1,
+   "end": 67.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "กลิ่นไม่หาย หรือมีไฟลุก",
+   "en": "If the smell stays, or there's fire"
+  },
+  {
+   "n": 38,
+   "start": 67.7,
+   "end": 69.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "yellow",
+   "th": "โทร 199",
+   "en": "call 199"
+  },
+  {
+   "n": 39,
+   "start": 69.2,
+   "end": 70.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "กดติดตาม กลับบ้านให้ปลอดภัย",
+   "en": "Follow, and get home safe"
+  }
+ ]
+}
