@@ -208,9 +208,11 @@ def card_panel(card, W, sec):
     """House-style infographic card. `sec` = seconds since the card appeared.
 
     Timed options (seconds since the card appeared):
-      reveal   [t1, t2, …]  body paragraph 2, 3, … (split on "\\n") fades in at t1, t2, …
+      reveal   [t1, t2, …]  body paragraphs (split on "\\n") fade in at these times; with fewer times
+                            than paragraphs the first paragraph shows at once and the times start at the 2nd
       rows[i].hl_at          row i gets a highlight band from that time
-      count_up true          the first number in "big" counts up from 0 (0.35–1.35 s)
+      count_up true          the first number in "big" counts up from 0
+      count_at [start, dur]  when it counts (default [0.35, 1.0])
       compact  true          shorter rows for long lists (e.g. 6 rows)
       bars[i].show_value     false hides the % at the end of a bar
     """
@@ -231,12 +233,15 @@ def card_panel(card, W, sec):
     big_text = card.get("big", "")
     big_l = wrap(md, big_text, f_big, inner) if big_text else []
     if big_l and card.get("count_up"):
-        k = ease((sec - 0.35) / 1.0)
+        c0, cd = card.get("count_at", [0.35, 1.0])
+        k = ease((sec - c0) / max(0.01, cd))
         big_l = [count_up(ln, k) for ln in big_l]
     # body paragraphs keep their index so later ones can be revealed on cue
-    body_l = [(pi, ln) for pi, para in enumerate(card.get("body", "").split("\n")) if para
-              for ln in wrap(md, para, f_body, inner)]
-    reveal = [0.0] + list(card.get("reveal", []))
+    paras = [para for para in card.get("body", "").split("\n") if para.strip()]
+    body_l = [(pi, ln) for pi, para in enumerate(paras) for ln in wrap(md, para, f_body, inner)]
+    reveal = list(card.get("reveal", []))
+    if len(reveal) < len(paras):  # fewer times than paragraphs: the first paragraph shows at once
+        reveal = [0.0] + reveal
     src_l = wrap(md, card.get("source", ""), f_src, inner)
     rows = card.get("rows", [])
     row_x = int(W * (0.12 if compact else 0.25))
@@ -267,7 +272,8 @@ def card_panel(card, W, sec):
         pd.text((p, y - int(W * 0.01)), ln, font=f_big, fill=RED)
         y += lh_big
     for pi, ln in body_l:
-        k = ease((sec - reveal[min(pi, len(reveal) - 1)]) / 0.3) if pi else 1.0
+        t_in = reveal[min(pi, len(reveal) - 1)] if reveal else 0.0
+        k = ease((sec - t_in) / 0.3) if t_in > 0 else 1.0
         if k > 0:  # unrevealed paragraphs keep their space so the card never jumps
             pd.text((p, y), ln, font=f_body, fill=mix(CREAM, (0x3A, 0x3D, 0x48), k))
         y += lh_b
@@ -342,7 +348,8 @@ def still_source(shot, W, H, base):
     if img is None and shot.get("image_from"):
         img = load_shot_image(base, shot["image_from"])
     if img is None:
-        return placeholder(shot, W, H), False
+        ph = placeholder(shot, W, H)
+        return (tinted(ph, shot["tint"]) if shot.get("tint") else ph), False
     if shot.get("tint"):
         img = tinted(img, shot["tint"])
     return img, True
@@ -690,9 +697,12 @@ def main():
     # audio inputs
     audio_args, amix = [], None
     audio = scene.get("audio", {}) or {}
-    # (path, volume, delay_seconds): whole-timeline tracks start at 0
-    tracks = [(os.path.join(base, audio[k]), v, 0.0) for k, v in (("vo", 1.0), ("music", 0.35), ("sfx", 0.8))
+    # (path, volume, delay_seconds, max_seconds): whole-timeline tracks start at 0 and are never trimmed
+    tracks = [(os.path.join(base, audio[k]), v, 0.0, None) for k, v in (("vo", 1.0), ("music", 0.35), ("sfx", 0.8))
               if audio.get(k) and os.path.exists(os.path.join(base, audio[k]))]
+    # "vo_trim": 0.15 cuts each line at its caption end + 0.15 s (short fade), so an over-long take
+    # can't spill into a scripted silence; leave it out to play every file in full
+    vo_trim = audio.get("vo_trim")
     # per-line voice-over: vo_dir/<caption number>.mp3|wav|m4a is placed at that caption's start time
     if audio.get("vo_dir"):
         for i, c in enumerate(scene["captions"], 1):
@@ -700,16 +710,21 @@ def main():
             for ext in (".wav", ".mp3", ".m4a", ".ogg"):
                 p = os.path.join(base, audio["vo_dir"], f"{num:02d}{ext}")
                 if os.path.exists(p):
-                    tracks.append((p, 1.0, c["start"]))
+                    lim = None if vo_trim is None else c["end"] - c["start"] + float(vo_trim)
+                    tracks.append((p, 1.0, c["start"], lim))
                     break
-    for p, _, _ in tracks:
+    for p, _, _, _ in tracks:
         audio_args += ["-i", p]
     if tracks:
-        ins = "".join(f"[{i + 1}:a]aformat=sample_rates=44100:channel_layouts=stereo,"
+        def trim(lim):
+            return "" if lim is None else f"atrim=0:{lim:.3f},afade=t=out:st={max(0, lim - 0.06):.3f}:d=0.06,"
+        ins = "".join(f"[{i + 1}:a]aformat=sample_rates=44100:channel_layouts=stereo,{trim(lim)}"
                       f"adelay={int(d * 1000)}:all=1,volume={v}[a{i}];"
-                      for i, (_, v, d) in enumerate(tracks))
+                      for i, (_, v, d, lim) in enumerate(tracks))
+        # "silence": [[45.2, 46.0], …] mutes the whole mix there, for the scripted dead-silent beats
+        mute = "".join(f"volume=0:enable='between(t,{a},{b})'," for a, b in audio.get("silence", []))
         amix = ins + "".join(f"[a{i}]" for i in range(len(tracks))) + \
-            f"amix=inputs={len(tracks)}:normalize=0,atrim=0:{total},apad=whole_dur={total}[aout]"
+            f"amix=inputs={len(tracks)}:normalize=0,{mute}atrim=0:{total},apad=whole_dur={total}[aout]"
     elif args.temp_audio:
         audio_args += ["-f", "lavfi", "-t", f"{total}", "-i", "anoisesrc=color=pink:amplitude=0.25:r=44100",
                        "-f", "lavfi", "-t", f"{total}", "-i", "sine=frequency=55:sample_rate=44100"]
@@ -744,6 +759,8 @@ def main():
         elif clip:
             frames = video_frames(clip, W, H, n, fps, start=shot.get("clip_start", 0.0),
                                   speed=shot.get("clip_speed", 1.0), fit=shot.get("clip_fit") == "fit")
+            if shot.get("tint"):
+                frames = [tinted(f, shot["tint"]) for f in frames]
             get = lambda i, frames=frames: frames[i]
             kind = "clip"
         else:
@@ -756,14 +773,25 @@ def main():
         trans = shot.get("transition", "cut")
         tn = int(fps * (0.5 if trans == "fade_black" else 0.18))
         hold = round((shot["freeze_at"] - shot["start"]) * fps) if shot.get("freeze_at") else n
+        frozen = None
         for i in range(n):
-            fr = draw_overlays(get(min(i, hold)), shot, W, H, i / fps)
+            if i >= hold:  # freeze_at: hold one frame (a "shake" still would otherwise keep jittering)
+                if frozen is None:
+                    frozen = get(hold)
+                base_fr = frozen
+            else:
+                base_fr = get(i)
+            fr = draw_overlays(base_fr, shot, W, H, i / fps)
             if trans == "fade_black" and i < tn:
                 fr = Image.blend(black, fr, i / tn)
             elif trans == "flash_white" and i < tn:
                 fr = Image.blend(white, fr, i / tn)
-            if shot.get("fade_out") and i >= n - tn:
-                fr = Image.blend(fr, black, (i - (n - tn) + 1) / tn)
+            fo = shot.get("fade_out")
+            if fo:
+                # true = short fade (the shot's transition length); a number = fade over that many seconds
+                fn = max(1, min(n, round(fo * fps))) if not isinstance(fo, bool) else tn
+                if i >= n - fn:
+                    fr = Image.blend(fr, black, (i - (n - fn) + 1) / fn)
             if i == n // 2:
                 thumbs.append(fr.copy())
             enc.stdin.write(fr.tobytes())

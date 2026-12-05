@@ -1,0 +1,638 @@
+{
+ "title": "ถ้ามีคนโทรมาบอกว่าพัสดุของคุณมีของผิดกฎหมาย",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "output": "scene03.mp4",
+ "audio": {
+  "vo": null,
+  "vo_dir": "vo",
+  "music": "audio/music.wav",
+  "sfx": "audio/ambience.wav",
+  "silence": [
+   [
+    45.2,
+    46.0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "start": 0.0,
+   "end": 2.2,
+   "scene": "phone",
+   "move": "static",
+   "label": "นิ้วโป้งค้างเหนือแท่งเขียวบนจอฟ้าเทา จุดส้มเล็กที่ขอบบนจอ (ภาพเดียวกับ S15)"
+  },
+  {
+   "id": "S02",
+   "start": 2.2,
+   "end": 6.0,
+   "scene": "phone",
+   "move": "push_in_slow",
+   "label": "จอวิดีโอคอล ห้องเทาว่าง เงาเทาไร้หน้าครึ่งบนเฟรม จุดส้มที่ขอบบน (ใช้ซ้ำใน S09, S16)"
+  },
+  {
+   "id": "S03",
+   "start": 6.0,
+   "end": 9.9,
+   "scene": "living",
+   "move": "push_in_slow",
+   "label": "ห้องนั่งเล่นตอนค่ำ ไฟเพดานส้ม ใบเตยนั่งพื้นข้างโต๊ะกินข้าว มือถือจอส้มพิงแก้ว (สายแม่ เปิดลำโพง)",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "ใบเตย",
+     "at": [
+      0.45,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "start": 9.9,
+   "end": 14.1,
+   "scene": "living",
+   "move": "static",
+   "label": "ช็อตเบาะแส: โต๊ะว่าง ไม่มีพัสดุ ที่ 12.1 มือถือสั่น จอส้มกลายเป็นฟ้าเทา เหลือจุดส้มที่ขอบบน",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S05",
+   "start": 14.1,
+   "end": 16.3,
+   "scene": "living",
+   "move": "push_in_slow",
+   "label": "ใบเตยครึ่งตัว แนบโทรศัพท์ที่หู ตัวค้าง ช้อนยังอยู่ในมือ แสงฟ้าจากจอบนแก้ม"
+  },
+  {
+   "id": "S06",
+   "start": 16.3,
+   "end": 19.4,
+   "scene": "living",
+   "move": "pan_right",
+   "label": "มุมหลังเฉียง ใบเตยยืนหันหลัง โทรศัพท์แนบหู เงายาวบนผนังครีม ชามข้าวกินค้างบนโต๊ะ"
+  },
+  {
+   "id": "S07",
+   "start": 19.4,
+   "end": 23.2,
+   "scene": "living",
+   "move": "push_in_slow",
+   "label": "ใบเตยยืนข้างบันได มือแตะอก ไหล่ห่อ เงาบนผนังดูใหญ่ ไหล่กว้าง"
+  },
+  {
+   "id": "S08",
+   "start": 23.2,
+   "end": 24.8,
+   "scene": "phone",
+   "move": "static",
+   "label": "มือถือโทรศัพท์ตรงหน้า จอฟ้าเทาเรียบ จุดส้มที่ขอบบน ฉากหลังส้มเบลอ"
+  },
+  {
+   "id": "S09",
+   "start": 24.8,
+   "end": 28.5,
+   "scene": "phone",
+   "move": "push_in_slow",
+   "label": "ช็อตเบาะแส: ภาพ S02 เงาเทานิ่งในห้องเทา ดูน่าเชื่อถือ จุดส้มยังอยู่",
+   "image_from": "S02"
+  },
+  {
+   "id": "S10",
+   "start": 28.5,
+   "end": 33.8,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 1",
+   "bg": "S07",
+   "card": {
+    "big": "8,595 ล้านบาท",
+    "count_up": true,
+    "body": "ความเสียหายจากคดีออนไลน์ที่รับแจ้ง\n220,475 รายการ ช่วง ม.ค.–ส.ค. 2569",
+    "source": "ที่มา: ศูนย์ AOC 1441 กระทรวงดีอี ผ่านเดลินิวส์ (10 ต.ค. 2569)",
+    "count_at": [
+     3.2,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "S11",
+   "start": 33.8,
+   "end": 36.9,
+   "scene": "living",
+   "move": "push_in",
+   "label": "ใบเตยนั่งบันไดขั้นล่าง ถือโทรศัพท์สองมือระดับเข่า ก้มมองจอ แสงฟ้าส่องหน้า ไฟห้องหรี่"
+  },
+  {
+   "id": "S12",
+   "start": 36.9,
+   "end": 39.0,
+   "scene": "phone",
+   "move": "static",
+   "label": "กรอบเดียวกับ S01: นิ้วโป้งเลื่อนเข้าหาแท่งเขียวช้าๆ จุดส้มที่ขอบบน",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S13",
+   "start": 39.0,
+   "end": 42.1,
+   "scene": "phone",
+   "move": "static",
+   "label": "กรอบเดียวกับ S01: นิ้วชะงัก เลื่อนขึ้นไปแตะจุดส้ม ขอบบนจอเรืองส้ม",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S14",
+   "start": 42.1,
+   "end": 46.0,
+   "scene": "kitchen",
+   "move": "shake",
+   "label": "ครัวแม่แสงส้ม แม่ลุกพรวด โทรศัพท์แนบหู มือยื่นจะคว้า ภาพค้างและเงียบที่ 45.2",
+   "freeze_at": 45.2,
+   "caption_shade": true,
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "แม่",
+     "at": [
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 46.0,
+   "end": 49.4,
+   "scene": "phone",
+   "move": "push_in_slow",
+   "label": "แฟลชขาว แล้วภาพ S01: นิ้วค้างเหนือแท่งเขียว ไม่แตะ ที่ 47.7 ถอยนิ้วกำเข้ามือ",
+   "transition": "flash_white",
+   "image_from": "S01"
+  },
+  {
+   "id": "S16a",
+   "start": 49.4,
+   "end": 52.9,
+   "scene": "phone",
+   "move": "pull_out",
+   "label": "ภาพ S02 ขอบแดงเลือดหมู เงาเทาที่เคยน่าเชื่อ ตอนนี้ดูว่างและเย็น",
+   "image_from": "S02",
+   "overlays": [
+    {
+     "type": "edge",
+     "color": "maroon",
+     "strength": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S16b",
+   "start": 52.9,
+   "end": 53.4,
+   "scene": "phone",
+   "move": "static",
+   "label": "จอดับ เงาหายไป (ภาพ S02 ย้อมเกือบดำ)",
+   "image_from": "S02",
+   "tint": [
+    0,
+    0,
+    0,
+    0.9
+   ]
+  },
+  {
+   "id": "S17",
+   "start": 53.4,
+   "end": 60.3,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 2",
+   "bg": "S18",
+   "card": {
+    "title": "ตำรวจไม่ต้องให้คุณ\nโอนเงินเพื่อตรวจสอบ",
+    "body": "เจ้าหน้าที่มีอำนาจตามกฎหมาย ยึดหรืออายัดเองได้\nใครวิดีโอคอลมาให้โอน เพื่อแสดงความบริสุทธิ์ใจ คือมิจฉาชีพแน่นอน",
+    "reveal": [
+     1.8,
+     3.6
+    ],
+    "source": "ที่มา: สำนักงานตำรวจแห่งชาติ ผ่าน Thai PBS (16 ธ.ค. 2567)"
+   }
+  },
+  {
+   "id": "S18",
+   "start": 60.3,
+   "end": 63.8,
+   "scene": "living",
+   "move": "pull_out",
+   "label": "ใบเตยนั่งบันไดขั้นล่าง วางโทรศัพท์คว่ำข้างตัว ไหล่คลาย เงยมองหลอดไฟ แสงส้มเต็มห้อง"
+  },
+  {
+   "id": "S19",
+   "start": 63.8,
+   "end": 67.1,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 3",
+   "bg": "S18",
+   "card": {
+    "tag": "เบอร์ที่ควรรู้",
+    "title": "ถูกหลอกโอนแล้ว โทร 1441 ทันที",
+    "rows": [
+     {
+      "big": "1441",
+      "text": "ได้ตลอด 24 ชั่วโมง",
+      "hl_at": 1.5
+     },
+     {
+      "big": "",
+      "text": "หรือแจ้งความออนไลน์ที่ thaipoliceonline.go.th"
+     },
+     {
+      "big": "1599",
+      "text": "แจ้งเบาะแส"
+     }
+    ],
+    "source": "ที่มา: สำนักงานตำรวจแห่งชาติ ผ่าน Thai PBS (16 ธ.ค. 2567)"
+   }
+  },
+  {
+   "id": "S20",
+   "start": 67.1,
+   "end": 71.2,
+   "scene": "alley",
+   "move": "pull_out",
+   "label": "มองผ่านประตูหน้าบ้าน ลุงสมถือไฟฉาย ยกโทรศัพท์จอดับให้ดู ไหล่ใบเตยที่ขอบล่าง แล้วจางดำ",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "ลุงสม",
+     "at": [
+      0.55,
+      0.2
+     ]
+    }
+   ],
+   "fade_out": 0.3
+  }
+ ],
+ "captions": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 2.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ถ้ามีสายแจ้งพัสดุผิดกฎหมาย",
+   "en": "If a caller says your parcel is illegal"
+  },
+  {
+   "n": 2,
+   "start": 2.2,
+   "end": 4.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "อย่ารีบพิสูจน์ว่าคุณบริสุทธิ์",
+   "en": "Don't rush to prove you're innocent"
+  },
+  {
+   "n": 3,
+   "start": 4.2,
+   "end": 6.0,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เพราะนั่นคือสิ่งที่เขารอ",
+   "en": "That's exactly what he's waiting for"
+  },
+  {
+   "n": 4,
+   "start": 6.0,
+   "end": 8.0,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "สิบนาทีก่อน คุณยังกินข้าวอยู่",
+   "en": "Ten minutes ago, you were having dinner"
+  },
+  {
+   "n": 5,
+   "start": 8.0,
+   "end": 9.9,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "ยังสั่งของออนไลน์ทุกวันไหม",
+   "en": "Still ordering online every day?"
+  },
+  {
+   "n": 6,
+   "start": 9.9,
+   "end": 12.1,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "ช่วงนี้หนูไม่ได้สั่งของเลยนะแม่",
+   "en": "I haven't ordered a thing lately, Mom"
+  },
+  {
+   "n": 7,
+   "start": 12.6,
+   "end": 14.1,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แป๊บนะแม่ มีสายเข้า",
+   "en": "Hold on, Mom. Another call"
+  },
+  {
+   "n": 8,
+   "start": 14.1,
+   "end": 16.3,
+   "speaker": "ปลายสาย",
+   "color": "yellow",
+   "th": "พัสดุในชื่อคุณมีของผิดกฎหมาย",
+   "en": "A parcel in your name holds illegal goods"
+  },
+  {
+   "n": 9,
+   "start": 16.3,
+   "end": 17.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เขาเรียกชื่อ นามสกุลคุณ",
+   "en": "He says your name. Your surname"
+  },
+  {
+   "n": 10,
+   "start": 17.9,
+   "end": 19.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ถูกหมด ไม่ผิดสักตัว",
+   "en": "All correct. Not one letter off"
+  },
+  {
+   "n": 11,
+   "start": 19.4,
+   "end": 21.6,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แต่หนูไม่ได้ส่งอะไรเลยนะคะ",
+   "en": "But I never sent anything"
+  },
+  {
+   "n": 12,
+   "start": 21.6,
+   "end": 23.2,
+   "speaker": "ปลายสาย",
+   "color": "yellow",
+   "th": "ต้องตรวจสอบบัญชีคุณ",
+   "en": "We must inspect your account"
+  },
+  {
+   "n": 13,
+   "start": 23.2,
+   "end": 24.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แล้วเขาขอวิดีโอคอล",
+   "en": "Then he asks for a video call"
+  },
+  {
+   "n": 14,
+   "start": 24.8,
+   "end": 26.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "อย่างน้อยเขารู้ชื่อคุณถูกทุกตัว",
+   "en": "At least he got your name exactly right"
+  },
+  {
+   "n": 15,
+   "start": 26.9,
+   "end": 28.5,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ฟังดูเป็นเจ้าหน้าที่จริง",
+   "en": "He sounds like a real officer"
+  },
+  {
+   "n": 16,
+   "start": 28.5,
+   "end": 30.1,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "8 เดือนแรกของปี 69",
+   "en": "In the first 8 months of 2026"
+  },
+  {
+   "n": 17,
+   "start": 30.1,
+   "end": 31.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คดีออนไลน์เสียหายรวม",
+   "en": "online crime losses reached"
+  },
+  {
+   "n": 18,
+   "start": 31.7,
+   "end": 33.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "8,595 ล้านบาท",
+   "en": "8,595 million baht"
+  },
+  {
+   "n": 19,
+   "start": 33.8,
+   "end": 35.3,
+   "speaker": "ปลายสาย",
+   "color": "yellow",
+   "th": "โอนมาก่อน เดี๋ยวคืนให้",
+   "en": "Transfer it first. You'll get it back"
+  },
+  {
+   "n": 20,
+   "start": 35.3,
+   "end": 36.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณไม่ได้ทำอะไรผิด",
+   "en": "You've done nothing wrong"
+  },
+  {
+   "n": 21,
+   "start": 36.9,
+   "end": 38.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณเลยอยากพิสูจน์",
+   "en": "So you want to prove it"
+  },
+  {
+   "n": 22,
+   "start": 39.0,
+   "end": 40.5,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แม่ หนูขอวางก่อนนะ",
+   "en": "Mom, I have to hang up"
+  },
+  {
+   "n": 23,
+   "start": 40.5,
+   "end": 42.1,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "ตำรวจให้โอนเงินไปตรวจสอบ",
+   "en": "The police want me to transfer money for a check"
+  },
+  {
+   "n": 24,
+   "start": 42.1,
+   "end": 43.6,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "เดี๋ยวลูก! อย่าโอนนะ!",
+   "en": "Wait, dear! Don't transfer!"
+  },
+  {
+   "n": 25,
+   "start": 43.6,
+   "end": 45.2,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "ตำรวจที่ไหนให้โอนเงิน!",
+   "en": "What police ask you to send money?!"
+  },
+  {
+   "n": 26,
+   "start": 46.0,
+   "end": 47.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณชั่งใจมาแล้วทุกอย่าง",
+   "en": "You weighed everything"
+  },
+  {
+   "n": 27,
+   "start": 47.7,
+   "end": 49.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "ยกเว้นเรื่องเดียว",
+   "en": "except one thing"
+  },
+  {
+   "n": 28,
+   "start": 49.4,
+   "end": 51.0,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เขารู้ชื่อคุณถูกทุกตัว",
+   "en": "He got your name exactly right"
+  },
+  {
+   "n": 29,
+   "start": 51.0,
+   "end": 52.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "ไม่ได้แปลว่าเป็นเจ้าหน้าที่",
+   "en": "That doesn't make him an officer"
+  },
+  {
+   "n": 30,
+   "start": 53.4,
+   "end": 55.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ตำรวจไม่ต้องให้คุณโอนเงิน",
+   "en": "Police don't need you to transfer money"
+  },
+  {
+   "n": 31,
+   "start": 55.2,
+   "end": 57.0,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "เจ้าหน้าที่จริงอายัดเองได้",
+   "en": "Real officers can freeze accounts themselves"
+  },
+  {
+   "n": 32,
+   "start": 57.0,
+   "end": 58.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ใครวิดีโอคอลมาให้โอน",
+   "en": "Anyone who video-calls asking for a transfer"
+  },
+  {
+   "n": 33,
+   "start": 58.8,
+   "end": 60.3,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คือมิจฉาชีพแน่นอน",
+   "en": "is a scammer. No exceptions"
+  },
+  {
+   "n": 34,
+   "start": 60.3,
+   "end": 61.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "วางสาย อย่าโอน",
+   "en": "Hang up. Don't transfer"
+  },
+  {
+   "n": 35,
+   "start": 61.8,
+   "end": 63.8,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แม้เขาจะรู้ชื่อคุณถูกทุกตัว",
+   "en": "even if he knows your name perfectly"
+  },
+  {
+   "n": 36,
+   "start": 63.8,
+   "end": 65.3,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ถ้าเผลอโอนไปแล้ว",
+   "en": "If you've already transferred"
+  },
+  {
+   "n": 37,
+   "start": 65.3,
+   "end": 67.1,
+   "speaker": "ผู้บรรยาย",
+   "color": "yellow",
+   "th": "โทร 1441 ทันที",
+   "en": "call 1441 right away"
+  },
+  {
+   "n": 38,
+   "start": 67.1,
+   "end": 68.9,
+   "speaker": "ลุงสม",
+   "color": "yellow",
+   "th": "เมื่อวานลุงก็เกือบโอนไปแล้ว",
+   "en": "Yesterday, I almost transferred too"
+  },
+  {
+   "n": 39,
+   "start": 68.9,
+   "end": 70.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ติดตามไว้ สายต่อไปอาจเป็นคุณ",
+   "en": "Follow. The next call may be yours"
+  }
+ ]
+}

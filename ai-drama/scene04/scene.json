@@ -1,0 +1,740 @@
+{
+ "title": "ถ้าแม่พูดไม่ชัดตอนคุยโทรศัพท์",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "output": "scene04.mp4",
+ "audio": {
+  "vo": null,
+  "vo_dir": "vo",
+  "music": "audio/music.wav",
+  "sfx": "audio/ambience.wav",
+  "silence": [
+   [
+    39.6,
+    40.4
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "start": 0.0,
+   "end": 2.2,
+   "scene": "living",
+   "move": "push_in_slow",
+   "label": "มุมบนลงโต๊ะกลาง โทรศัพท์เคสเหลืองจอสว่าง สายเรียกเข้าจากแม่ ข้างๆ มีโทรศัพท์สีเทาคว่ำอยู่",
+   "overlays": [
+    {
+     "type": "text",
+     "text": "17:20",
+     "at": [
+      0.5,
+      0.175
+     ],
+     "size": 0.04,
+     "font": "semi"
+    },
+    {
+     "type": "text",
+     "text": "แม่",
+     "at": [
+      0.5,
+      0.265
+     ],
+     "size": 0.085
+    },
+    {
+     "type": "text",
+     "text": "สายเรียกเข้า",
+     "at": [
+      0.5,
+      0.325
+     ],
+     "size": 0.034,
+     "font": "med"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "start": 2.2,
+   "end": 5.9,
+   "scene": "kitchen",
+   "move": "push_in_slow",
+   "label": "ครัวแม่แสงส้มตอนเย็น แม่ยืนข้างโต๊ะ โทรศัพท์ที่หูขวา แขนซ้ายห้อยนิ่ง มุมล่างซ้ายมีเศษแก้ว (ไม่เน้น)",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "แม่",
+     "at": [
+      0.55,
+      0.11
+     ]
+    }
+   ],
+   "caption_shade": true
+  },
+  {
+   "id": "S03",
+   "start": 5.9,
+   "end": 9.5,
+   "scene": "living",
+   "move": "static",
+   "label": "ใบเตยนั่งขัดสมาธิบนโซฟา โทรศัพท์แนบหูซ้าย พิมพ์แล็ปท็อป โต๊ะกลางมีโทรศัพท์สีเทา กุญแจรถแขวนข้างประตู",
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "ใบเตย",
+     "at": [
+      0.42,
+      0.18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "start": 9.5,
+   "end": 13.3,
+   "scene": "kitchen",
+   "move": "push_in_slow",
+   "label": "ช็อตเบาะแส: มุมต่ำระดับพื้น เศษแก้วกับคราบชาข้างขาโต๊ะ ชายผ้าถุงและมือซ้ายแม่ห้อยนิ่ง (ใช้ซ้ำใน S13, S17)",
+   "caption_shade": true
+  },
+  {
+   "id": "S05",
+   "start": 13.3,
+   "end": 18.3,
+   "scene": "living",
+   "move": "pull_out",
+   "label": "ใบเตยด้านข้างบนโซฟา โทรศัพท์แนบหู ตามองแล็ปท็อป ฟังครึ่งหู กล้องถอยออกให้เห็นห้องอบอุ่น"
+  },
+  {
+   "id": "S06",
+   "start": 18.3,
+   "end": 22.1,
+   "scene": "kitchen",
+   "move": "push_in_slow",
+   "label": "โคลสอัพมือซ้ายแม่เกาะขอบโต๊ะผ้าลายตาราง นิ้วค่อยๆ คลายจนเหลือแค่ปลายนิ้ว ไม่เห็นหน้า",
+   "caption_shade": true,
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S07",
+   "start": 22.1,
+   "end": 26.0,
+   "scene": "living",
+   "move": "push_in",
+   "label": "ใบเตยด้านหน้า หัวเราะเบาๆ แล้วนิ่งไป หลังตั้งตรง มือขวายกออกจากแล็ปท็อป"
+  },
+  {
+   "id": "S08",
+   "start": 26.0,
+   "end": 29.4,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 1",
+   "bg": "S07",
+   "card": {
+    "tag": "ข้อมูลจริง",
+    "title": "B.E.F.A.S.T.",
+    "compact": true,
+    "rows": [
+     {
+      "big": "B",
+      "text": "เสียการทรงตัว"
+     },
+     {
+      "big": "E",
+      "text": "มองเห็นผิดปกติ"
+     },
+     {
+      "big": "F",
+      "text": "หน้าเบี้ยว"
+     },
+     {
+      "big": "A",
+      "text": "แขนขาอ่อนแรงหรือชาครึ่งซีก",
+      "hl_at": 1.0
+     },
+     {
+      "big": "S",
+      "text": "พูดไม่ชัด",
+      "hl_at": 0.3
+     },
+     {
+      "big": "T",
+      "text": "รีบโทร 1669"
+     }
+    ],
+    "source": "ที่มา: กรมควบคุมโรค (29 ต.ค. 2568)"
+   }
+  },
+  {
+   "id": "S09",
+   "start": 29.4,
+   "end": 31.3,
+   "scene": "living",
+   "move": "shake",
+   "label": "โคลสอัพข้างประตู มือขวาใบเตยคว้ากุญแจรถจากตะขอ พวงกุญแจแกว่ง ขอบซ้ายเห็นไหล่ ผม และโทรศัพท์ที่หู",
+   "clip_fit": "fit"
+  },
+  {
+   "id": "S10",
+   "start": 31.3,
+   "end": 34.5,
+   "scene": "kitchen",
+   "move": "static",
+   "label": "แม่ครึ่งตัวจากด้านข้างเฉียงหลัง ยืดหลังตรง เงยหน้า มือซ้ายวางราบบนโต๊ะ แสงส้มอุ่นขึ้น",
+   "caption_shade": true
+  },
+  {
+   "id": "S11",
+   "start": 34.5,
+   "end": 38.1,
+   "scene": "living",
+   "move": "static",
+   "label": "โคลสอัพมือซ้ายถือโทรศัพท์เคสเหลืองหันจอเข้ากล้อง นิ้วโป้งค้างเหนือปุ่มแดงวางสาย มือขวาเกี่ยวพวงกุญแจ",
+   "overlays": [
+    {
+     "type": "text",
+     "text": "แม่",
+     "at": [
+      0.5,
+      0.15
+     ],
+     "size": 0.06
+    },
+    {
+     "type": "text",
+     "text": "17:34",
+     "at": [
+      0.5,
+      0.25
+     ],
+     "size": 0.13
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "start": 38.1,
+   "end": 40.4,
+   "scene": "kitchen",
+   "move": "push_in",
+   "label": "ด้านหลังแม่ เอื้อมมือขวาไปหาไม้กวาดที่พิงผนัง แขนซ้ายแนบตัว เศษแก้วบนพื้น ภาพค้าง+เงียบสนิทที่ 39.6",
+   "caption_shade": true,
+   "freeze_at": 39.6,
+   "clip_speed": 1.5
+  },
+  {
+   "id": "S13",
+   "start": 40.4,
+   "end": 45.9,
+   "scene": "kitchen",
+   "move": "tilt_down_push",
+   "label": "แฟลชขาว แล้วเฟรม S04 ย้อมเย็น ขอบมืด นาฬิกาใหญ่ 17:34 หมุนย้อนไป 16:00 (42.4–43.4)",
+   "transition": "flash_white",
+   "image_from": "S04",
+   "tint": [
+    80,
+    110,
+    170,
+    0.45
+   ],
+   "caption_shade": true,
+   "overlays": [
+    {
+     "type": "edge",
+     "color": "black",
+     "strength": 0.6
+    },
+    {
+     "type": "clock",
+     "at": [
+      0.5,
+      0.25
+     ],
+     "from": "17:34",
+     "to": "16:00",
+     "roll": [
+      2.0,
+      3.0
+     ],
+     "size": 0.17
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "start": 45.9,
+   "end": 47.9,
+   "scene": "living",
+   "move": "static",
+   "label": "มุมบนเฉียงโต๊ะกลาง วางกุญแจรถลงข้างแล็ปท็อป มือขวายกโทรศัพท์สีเทาจอสว่าง ขอบบนเห็นเครื่องเหลืองยังไม่วางสาย",
+   "overlays": [
+    {
+     "type": "text",
+     "text": "1669",
+     "at": [
+      0.55,
+      0.34
+     ],
+     "size": 0.07,
+     "t0": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "start": 47.9,
+   "end": 51.4,
+   "scene": "living",
+   "move": "push_in_slow",
+   "label": "ใบเตยยืนกลางห้อง โทรศัพท์สีเทาแนบหูขวา มือซ้ายถือเครื่องเหลืองระดับอก (เปิดลำโพง) ด้านหลังเบลอเห็นกุญแจบนโต๊ะ"
+  },
+  {
+   "id": "S16",
+   "start": 51.4,
+   "end": 57.6,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 2",
+   "bg": "S15",
+   "card": {
+    "tag": "ข้อมูลจริง",
+    "big": "4 ชั่วโมง\n30 นาที",
+    "body": "มีอาการให้โทร 1669 แล้วนำส่งโรงพยาบาล\nที่ใกล้ที่สุดโดยเร็ว ภายใน 4 ชั่วโมง 30 นาที",
+    "bars": [
+     {
+      "value": 100,
+      "color": "red",
+      "show_value": false
+     }
+    ],
+    "bar_time": 4.5,
+    "source": "ที่มา: กรมควบคุมโรค (29 ต.ค. 2568)"
+   }
+  },
+  {
+   "id": "S17",
+   "start": 57.6,
+   "end": 59.6,
+   "scene": "kitchen",
+   "move": "static",
+   "label": "เฟรม S04 อีกครั้ง โทนส้มอุ่นตามเดิม นาฬิกา 16:00 เล็กค้างนิ่งที่ 1/3 บน",
+   "image_from": "S04",
+   "caption_shade": true,
+   "overlays": [
+    {
+     "type": "clock",
+     "at": [
+      0.5,
+      0.24
+     ],
+     "from": "16:00",
+     "size": 0.09
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "start": 59.6,
+   "end": 63.1,
+   "scene": "kitchen",
+   "move": "push_in_slow",
+   "label": "ครัวมุมกว้าง แม่นั่งเก้าอี้ข้างโต๊ะ หลังตรง โทรศัพท์แนบหู ไม้กวาดยังพิงผนัง เศษแก้วยังอยู่ หน้าต่างด้านหลังเริ่มมืด",
+   "caption_shade": true
+  },
+  {
+   "id": "S19",
+   "start": 63.1,
+   "end": 67.2,
+   "scene": "card",
+   "move": "static",
+   "label": "การ์ด 3",
+   "bg": "S18",
+   "card": {
+    "tag": "ข้อมูลจริง",
+    "big": "37,947 คน",
+    "count_up": true,
+    "body": "เสียชีวิตจากโรคหลอดเลือดสมอง ปี 2566",
+    "source": "ที่มา: รายงานสถิติสาธารณสุข อ้างใน กรมควบคุมโรค (29 ต.ค. 2568)"
+   }
+  },
+  {
+   "id": "S20",
+   "start": 67.2,
+   "end": 70.8,
+   "scene": "kitchen",
+   "move": "pull_out",
+   "label": "องค์ประกอบ S18 แม่นั่งถือโทรศัพท์ หันไปทางหน้าต่าง แสงแดงสลับฟ้ากวาดผ่านหน้าต่าง ไม่เห็นรถหรือคน แล้วจางดำ",
+   "image_from": "S18",
+   "caption_shade": true,
+   "fade_out": 0.3,
+   "clip_fit": "fit",
+   "overlays": [
+    {
+     "type": "wash",
+     "colors": [
+      "red",
+      "blue"
+     ],
+     "period": 0.7,
+     "alpha": 0.35,
+     "box": [
+      0.0,
+      0.0,
+      0.72,
+      0.6
+     ]
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 2.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ถ้าแม่พูดไม่ชัดตอนคุยโทรศัพท์",
+   "en": "If Mom's words slur on the phone"
+  },
+  {
+   "n": 2,
+   "start": 2.2,
+   "end": 3.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "อย่าเพิ่งวางสาย",
+   "en": "Don't hang up"
+  },
+  {
+   "n": 3,
+   "start": 3.9,
+   "end": 5.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "จนกว่าจะรู้ว่ามันเริ่มกี่โมง",
+   "en": "until you know what time it began"
+  },
+  {
+   "n": 4,
+   "start": 5.9,
+   "end": 7.5,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "ว่าไงแม่ กินข้าวหรือยัง",
+   "en": "Hi Mom. Have you eaten?"
+  },
+  {
+   "n": 5,
+   "start": 7.5,
+   "end": 9.5,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "กินแล้วลูก วันนี้ซุ่มซ่ามหน่อย",
+   "en": "I have, dear. Clumsy day, though"
+  },
+  {
+   "n": 6,
+   "start": 9.5,
+   "end": 11.5,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "ตอนสี่โมงเย็น แก้วชาหลุดมือ",
+   "en": "At 4 p.m. my tea glass slipped"
+  },
+  {
+   "n": 7,
+   "start": 11.5,
+   "end": 13.3,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "แขนซ้ายมันชาๆ เดี๋ยวก็หาย",
+   "en": "My left arm's a bit numb. It'll pass"
+  },
+  {
+   "n": 8,
+   "start": 13.3,
+   "end": 15.1,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "โธ่แม่ ระวังเศษแก้วด้วยนะ",
+   "en": "Oh Mom. Mind the broken glass"
+  },
+  {
+   "n": 9,
+   "start": 15.1,
+   "end": 16.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "อย่างน้อยแม่ก็ยังโทรมา",
+   "en": "At least Mom still called"
+  },
+  {
+   "n": 10,
+   "start": 16.7,
+   "end": 18.3,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุยกับคุณได้เหมือนทุกวัน",
+   "en": "and chats with you like every day"
+  },
+  {
+   "n": 11,
+   "start": 18.3,
+   "end": 19.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "แล้วเสียงแม่ก็เริ่มช้าลง",
+   "en": "Then her voice starts to slow"
+  },
+  {
+   "n": 12,
+   "start": 19.9,
+   "end": 22.1,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "แม่…แค่เหนื่อย…นิดหน่อย",
+   "en": "I'm… just a bit… tired"
+  },
+  {
+   "n": 13,
+   "start": 22.1,
+   "end": 23.8,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แม่ง่วงแล้วสิ เสียงยานเชียว",
+   "en": "You sound sleepy, Mom. All drawn out"
+  },
+  {
+   "n": 14,
+   "start": 23.8,
+   "end": 26.0,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "พูด…ไม่ค่อย…ถนัด…ลูก",
+   "en": "Words… won't… come out right"
+  },
+  {
+   "n": 15,
+   "start": 26.0,
+   "end": 27.7,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "พูดไม่ชัด แขนชาครึ่งซีก",
+   "en": "Slurred speech. One-sided numbness"
+  },
+  {
+   "n": 16,
+   "start": 27.7,
+   "end": 29.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "สัญญาณโรคหลอดเลือดสมอง",
+   "en": "Warning signs of a stroke"
+  },
+  {
+   "n": 17,
+   "start": 29.4,
+   "end": 31.3,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "หนูขับไปหา สองชั่วโมงถึง",
+   "en": "I'm driving over. Two hours"
+  },
+  {
+   "n": 18,
+   "start": 31.3,
+   "end": 33.0,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "เอ๊ะ แม่พูดชัดแล้วนะลูก",
+   "en": "Oh! I'm speaking clearly again"
+  },
+  {
+   "n": 19,
+   "start": 33.0,
+   "end": 34.5,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "หายแล้ว ไม่ต้องมาหรอก",
+   "en": "It's gone. No need to come"
+  },
+  {
+   "n": 20,
+   "start": 34.5,
+   "end": 36.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณโล่งใจ นิ้วเลื่อนไปปุ่มวาง",
+   "en": "Relieved, your thumb drifts to \"end call\""
+  },
+  {
+   "n": 21,
+   "start": 36.4,
+   "end": 38.1,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "แม่ไปกวาดเศษแก้วก่อนนะ",
+   "en": "I'll go sweep up that glass"
+  },
+  {
+   "n": 22,
+   "start": 38.1,
+   "end": 39.6,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "ค้างมาตั้งแต่สี่โมง",
+   "en": "It's been there since four"
+  },
+  {
+   "n": 23,
+   "start": 40.4,
+   "end": 42.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "คุณคิดว่านาฬิกาเพิ่งเริ่มเดิน",
+   "en": "You thought the clock had just started"
+  },
+  {
+   "n": 24,
+   "start": 42.4,
+   "end": 44.4,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "มันเริ่มเดินตอนแก้วตก",
+   "en": "It started when the glass fell"
+  },
+  {
+   "n": 25,
+   "start": 44.4,
+   "end": 45.9,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ผ่านไปแล้วชั่วโมงครึ่ง",
+   "en": "An hour and a half is already gone"
+  },
+  {
+   "n": 26,
+   "start": 46.4,
+   "end": 47.9,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แม่ อย่าเพิ่งวางสายนะ",
+   "en": "Mom, don't hang up"
+  },
+  {
+   "n": 27,
+   "start": 47.9,
+   "end": 49.8,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "แม่หนูพูดไม่ชัด แขนซ้ายชา",
+   "en": "My mom's speech slurred. Left arm numb"
+  },
+  {
+   "n": 28,
+   "start": 49.8,
+   "end": 51.4,
+   "speaker": "ใบเตย",
+   "color": "white",
+   "th": "เริ่มตั้งแต่สี่โมงเย็นค่ะ",
+   "en": "It started at 4 p.m."
+  },
+  {
+   "n": 29,
+   "start": 51.4,
+   "end": 53.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "มีอาการ โทร 1669 ทันที",
+   "en": "Any sign: call 1669 now"
+  },
+  {
+   "n": 30,
+   "start": 53.6,
+   "end": 55.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ส่งโรงพยาบาลที่ใกล้ที่สุด",
+   "en": "Get to the nearest hospital"
+  },
+  {
+   "n": 31,
+   "start": 55.6,
+   "end": 57.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "ภายใน 4 ชั่วโมง 30 นาที",
+   "en": "within 4 hours 30 minutes"
+  },
+  {
+   "n": 32,
+   "start": 57.6,
+   "end": 59.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "นับตั้งแต่เริ่มมีอาการครั้งแรก",
+   "en": "counted from the very first symptom"
+  },
+  {
+   "n": 33,
+   "start": 59.6,
+   "end": 61.6,
+   "speaker": "ผู้บรรยาย",
+   "color": "red",
+   "th": "หายเองแล้ว ก็ต้องรีบหาหมอ",
+   "en": "Gone on its own? Still see a doctor fast"
+  },
+  {
+   "n": 34,
+   "start": 61.6,
+   "end": 63.1,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "อย่ารอดูอาการ",
+   "en": "Don't wait and see"
+  },
+  {
+   "n": 35,
+   "start": 63.1,
+   "end": 65.0,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "โรคนี้คร่าชีวิตในปีเดียว",
+   "en": "In a single year, strokes killed"
+  },
+  {
+   "n": 36,
+   "start": 65.0,
+   "end": 67.2,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "37,947 คน",
+   "en": "37,947 people"
+  },
+  {
+   "n": 37,
+   "start": 67.2,
+   "end": 68.7,
+   "speaker": "แม่",
+   "color": "yellow",
+   "th": "รถมาแล้วลูก",
+   "en": "The ambulance is here, dear"
+  },
+  {
+   "n": 38,
+   "start": 68.7,
+   "end": 70.5,
+   "speaker": "ผู้บรรยาย",
+   "color": "white",
+   "th": "กดติดตาม แล้วโทรหาแม่บ้าง",
+   "en": "Follow, and call your mom more often"
+  }
+ ]
+}

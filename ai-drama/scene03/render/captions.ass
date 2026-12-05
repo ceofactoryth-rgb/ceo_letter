@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 540
+PlayResY: 960
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TH,Kanit,51,&H00FFFFFF,&H00FFFFFF,&H70140C0A,&H60000000,-1,0,0,0,100,100,0,0,1,2.2,3,5,40,40,40,1
+Style: EN,Kanit Medium,24,&H00FFFFFF,&H00FFFFFF,&H60140C0A,&H60000000,0,0,0,0,100,100,0,0,1,1.6,2,5,40,40,40,1
+Style: BOX,Kanit,51,&H004545D6,&H004545D6,&H004545D6,&H90000000,0,0,0,0,100,100,0,0,1,0,4,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ถ้ามีสายแจ้งพัสดุผิดกฎหมาย
+Dialogue: 2,0:00:00.00,0:00:02.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}If a caller says your parcel is illegal
+Dialogue: 1,0:00:02.20,0:00:04.20,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(73,564)\p1}m 14 0 l 381 0 b 388.7322 0 395 6.267799999999999 395 14 l 395 59 b 395 66.7322 388.7322 73 381 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:02.20,0:00:04.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}อย่ารีบพิสูจน์ว่าคุณบริสุทธิ์
+Dialogue: 2,0:00:02.20,0:00:04.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}Don't rush to prove you're innocent
+Dialogue: 2,0:00:04.20,0:00:06.00,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เพราะนั่นคือสิ่งที่เขารอ
+Dialogue: 2,0:00:04.20,0:00:06.00,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}That's exactly what he's waiting for
+Dialogue: 2,0:00:06.00,0:00:08.00,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}สิบนาทีก่อน คุณยังกินข้าวอยู่
+Dialogue: 2,0:00:06.00,0:00:08.00,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Ten minutes ago, you were having dinner
+Dialogue: 2,0:00:08.00,0:00:09.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}ยังสั่งของออนไลน์ทุกวันไหม
+Dialogue: 2,0:00:08.00,0:00:09.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Still ordering online every day?
+Dialogue: 2,0:00:09.90,0:00:12.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ช่วงนี้หนูไม่ได้สั่งของเลยนะแม่
+Dialogue: 2,0:00:09.90,0:00:12.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}I haven't ordered a thing lately, Mom
+Dialogue: 2,0:00:12.60,0:00:14.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แป๊บนะแม่ มีสายเข้า
+Dialogue: 2,0:00:12.60,0:00:14.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Hold on, Mom. Another call
+Dialogue: 2,0:00:14.10,0:00:16.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}พัสดุในชื่อคุณมีของผิดกฎหมาย
+Dialogue: 2,0:00:14.10,0:00:16.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}A parcel in your name holds illegal goods
+Dialogue: 2,0:00:16.30,0:00:17.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เขาเรียกชื่อ นามสกุลคุณ
+Dialogue: 2,0:00:16.30,0:00:17.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}He says your name. Your surname
+Dialogue: 2,0:00:17.90,0:00:19.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ถูกหมด ไม่ผิดสักตัว
+Dialogue: 2,0:00:17.90,0:00:19.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}All correct. Not one letter off
+Dialogue: 2,0:00:19.40,0:00:21.60,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แต่หนูไม่ได้ส่งอะไรเลยนะคะ
+Dialogue: 2,0:00:19.40,0:00:21.60,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}But I never sent anything
+Dialogue: 2,0:00:21.60,0:00:23.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}ต้องตรวจสอบบัญชีคุณ
+Dialogue: 2,0:00:21.60,0:00:23.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}We must inspect your account
+Dialogue: 2,0:00:23.20,0:00:24.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แล้วเขาขอวิดีโอคอล
+Dialogue: 2,0:00:23.20,0:00:24.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Then he asks for a video call
+Dialogue: 2,0:00:24.80,0:00:26.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}อย่างน้อยเขารู้ชื่อคุณถูกทุกตัว
+Dialogue: 2,0:00:24.80,0:00:26.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}At least he got your name exactly right
+Dialogue: 2,0:00:26.90,0:00:28.50,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ฟังดูเป็นเจ้าหน้าที่จริง
+Dialogue: 2,0:00:26.90,0:00:28.50,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}He sounds like a real officer
+Dialogue: 2,0:00:28.50,0:00:30.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}8 เดือนแรกของปี 69
+Dialogue: 2,0:00:28.50,0:00:30.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}In the first 8 months of 2026
+Dialogue: 2,0:00:30.10,0:00:31.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คดีออนไลน์เสียหายรวม
+Dialogue: 2,0:00:30.10,0:00:31.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}online crime losses reached
+Dialogue: 2,0:00:31.70,0:00:33.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}8,595 ล้านบาท
+Dialogue: 2,0:00:31.70,0:00:33.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}8,595 million baht
+Dialogue: 2,0:00:33.80,0:00:35.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}โอนมาก่อน เดี๋ยวคืนให้
+Dialogue: 2,0:00:33.80,0:00:35.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Transfer it first. You'll get it back
+Dialogue: 2,0:00:35.30,0:00:36.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คุณไม่ได้ทำอะไรผิด
+Dialogue: 2,0:00:35.30,0:00:36.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}You've done nothing wrong
+Dialogue: 2,0:00:36.90,0:00:38.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คุณเลยอยากพิสูจน์
+Dialogue: 2,0:00:36.90,0:00:38.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}So you want to prove it
+Dialogue: 2,0:00:39.00,0:00:40.50,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แม่ หนูขอวางก่อนนะ
+Dialogue: 2,0:00:39.00,0:00:40.50,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Mom, I have to hang up
+Dialogue: 2,0:00:40.50,0:00:42.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ตำรวจให้โอนเงินไปตรวจสอบ
+Dialogue: 2,0:00:40.50,0:00:42.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}The police want me to transfer money for a check
+Dialogue: 2,0:00:42.10,0:00:43.60,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}เดี๋ยวลูก! อย่าโอนนะ!
+Dialogue: 2,0:00:42.10,0:00:43.60,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Wait, dear! Don't transfer!
+Dialogue: 2,0:00:43.60,0:00:45.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}ตำรวจที่ไหนให้โอนเงิน!
+Dialogue: 2,0:00:43.60,0:00:45.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}What police ask you to send money?!
+Dialogue: 2,0:00:46.00,0:00:47.70,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คุณชั่งใจมาแล้วทุกอย่าง
+Dialogue: 2,0:00:46.00,0:00:47.70,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}You weighed everything
+Dialogue: 1,0:00:47.70,0:00:49.40,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(136,564)\p1}m 14 0 l 254 0 b 261.7322 0 268 6.267799999999999 268 14 l 268 59 b 268 66.7322 261.7322 73 254 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:47.70,0:00:49.40,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}ยกเว้นเรื่องเดียว
+Dialogue: 2,0:00:47.70,0:00:49.40,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}except one thing
+Dialogue: 2,0:00:49.40,0:00:51.00,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เขารู้ชื่อคุณถูกทุกตัว
+Dialogue: 2,0:00:49.40,0:00:51.00,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}He got your name exactly right
+Dialogue: 1,0:00:51.00,0:00:52.90,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(87,564)\p1}m 14 0 l 353 0 b 360.7322 0 367 6.267799999999999 367 14 l 367 59 b 367 66.7322 360.7322 73 353 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:00:51.00,0:00:52.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}ไม่ได้แปลว่าเป็นเจ้าหน้าที่
+Dialogue: 2,0:00:51.00,0:00:52.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}That doesn't make him an officer
+Dialogue: 2,0:00:53.40,0:00:55.20,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ตำรวจไม่ต้องให้คุณโอนเงิน
+Dialogue: 2,0:00:53.40,0:00:55.20,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Police don't need you to transfer money
+Dialogue: 2,0:00:55.20,0:00:57.00,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}เจ้าหน้าที่จริงอายัดเองได้
+Dialogue: 2,0:00:55.20,0:00:57.00,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Real officers can freeze accounts themselves
+Dialogue: 2,0:00:57.00,0:00:58.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ใครวิดีโอคอลมาให้โอน
+Dialogue: 2,0:00:57.00,0:00:58.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Anyone who video-calls asking for a transfer
+Dialogue: 2,0:00:58.80,0:01:00.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}คือมิจฉาชีพแน่นอน
+Dialogue: 2,0:00:58.80,0:01:00.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}is a scammer. No exceptions
+Dialogue: 1,0:01:00.30,0:01:01.80,BOX,,0,0,0,,{\fad(140,140)}{\an7\pos(140,564)\p1}m 14 0 l 247 0 b 254.7322 0 261 6.267799999999999 261 14 l 261 59 b 261 66.7322 254.7322 73 247 73 l 14 73 b 6.267799999999999 73 0 66.7322 0 59 l 0 14 b 0 6.267799999999999 6.267799999999999 0 14 0{\p0}
+Dialogue: 2,0:01:00.30,0:01:01.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\bord0\shad0}วางสาย อย่าโอน
+Dialogue: 2,0:01:00.30,0:01:01.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,652)\fs24}Hang up. Don't transfer
+Dialogue: 2,0:01:01.80,0:01:03.80,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}แม้เขาจะรู้ชื่อคุณถูกทุกตัว
+Dialogue: 2,0:01:01.80,0:01:03.80,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}even if he knows your name perfectly
+Dialogue: 2,0:01:03.80,0:01:05.30,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ถ้าเผลอโอนไปแล้ว
+Dialogue: 2,0:01:03.80,0:01:05.30,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}If you've already transferred
+Dialogue: 2,0:01:05.30,0:01:07.10,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}โทร 1441 ทันที
+Dialogue: 2,0:01:05.30,0:01:07.10,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}call 1441 right away
+Dialogue: 2,0:01:07.10,0:01:08.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51\1c&H4EC1F2&}เมื่อวานลุงก็เกือบโอนไปแล้ว
+Dialogue: 2,0:01:07.10,0:01:08.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Yesterday, I almost transferred too
+Dialogue: 2,0:01:08.90,0:01:10.90,TH,,0,0,0,,{\fad(140,140)}{\an5\pos(270,600)\fs51}ติดตามไว้ สายต่อไปอาจเป็นคุณ
+Dialogue: 2,0:01:08.90,0:01:10.90,EN,,0,0,0,,{\fad(140,140)}{\an5\pos(270,646)\fs24}Follow. The next call may be yours
